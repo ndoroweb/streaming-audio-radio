@@ -1,0 +1,431 @@
+[2026-06-07 18:22:50]   Berhasil via: player_client=web
+[2026-06-07 18:22:50] Lagu: Lagu Lawas Indonesia Terbaik - Lagu Buat Santai 🎷 | Smooth Jazz Cover by JAZZ KHATULISTIWA
+[2026-06-07 18:22:50] Streaming: Lagu Lawas Indonesia Terbaik - Lagu Buat Santai 🎷 | Smooth Jazz Cover by JAZZ KHATULISTIWA
+[2026-06-07 18:22:51] [ffmpeg] [https @ 00000295ecfadbc0] HTTP error 403 Forbidden
+[2026-06-07 18:22:51] [ffmpeg] [in#0 @ 00000295ecfb2b00] Error opening input: Server returned 403 Forbidden (access denied)
+[2026-06-07 18:22:51] [ffmpeg] Error opening input file https://rr2---sn-2uuxa3vh-2o3e.googlevideo.com/videoplayback?expire=1780852963&ei=g1QlarHmGemo4-EP2cnlqAc&ip=2001%3A448a%3Ad071%3A5f%3A3822%3A54ac%3Ac876%3Ae73b&id=o-AF2_lQ3zgtHPVLIvZwiS5n_WoKhM5PrHe-vdNh6b3Kbc&itag=18&source=youtube&requiressl=yes&xpc=EgVo2aDSNQ%3D%3D&cps=690&met=1780831363%2C&mh=Gs&mm=31%2C29&mn=sn-2uuxa3vh-2o3e%2Csn-2o30ac-5q&ms=au%2Crdu&mv=m&mvi=2&pl=54&rms=au%2Cau&initcwndbps=397500&bui=ARmQxEWR8WseCa9O0SdPC0GAV8Tcavw9ak9Ynv09kjHdGCn9qHeJ5DMOteN9q2iMILbljCs8D_hhofho&spc=SQ-umiu7N_it-6UAOeBeSvSkH647AfmY0iuMM9Xxc7MFi-VO2k9qAmPfDnJDMGWXYAT9zsFuPx59d7dWrNmIzY1Itd4&vprv=1&svpuc=1&mime=video%2Fmp4&ns=x4SHUCzeAO8-QpvRG6ScCPsV&rqh=1&gir=yes&clen=454192625&ratebypass=yes&dur=10387.980&lmt=1779092988318344&mt=1780831033&fvip=1&fexp=51565116%2C51565682&c=WEB&sefc=1&txp=3308224&n=H2IDmZa-aTwfVQ&sparams=expire%2Cei%2Cip%2Cid%2Citag%2Csource%2Crequiressl%2Cxpc%2Cbui%2Cspc%2Cvprv%2Csvpuc%2Cmime%2Cns%2Crqh%2Cgir%2Cclen%2Cratebypass%2Cdur%2Clmt&lsparams=cps%2Cmet%2Cmh%2Cmm%2Cmn%2Cms%2Cmv%2Cmvi%2Cpl%2Crms%2Cinitcwndbps&lsig=APaTxxMwRgIhALLFdoP-CZV90A4OmF5du3zT4zgi5Uqpqz8hatk4ttlAAiEAlup6HZhYzXpOMtTRUFxHVvRtS1-k0jD3oV_2X5q7oYY%3D&sig=AHEqNM4wRQIhAOGeRdPIEiWdieVs9BUzuFGYPgEuO8ZvNmgsY5iImX_aAiARRxCUaauwlAHn5HCo0vAweL_tlu7Hd-cxIE50WskOuA%3D%3D.
+[2026-06-07 18:22:51] [ffmpeg] Error opening input files: Server returned 403 Forbidden (access denied)
+[2026-06-07 18:22:51] ffmpeg berhenti dengan kode: 3436169992
+[2026-06-07 18:22:51] Stream error, mencoba lagu berikutnya dalam 3 detik...
+[2026-06-07 18:22:54] Memproses [3/4]: https://www.youtube.com/watch?v=0_CXCd0zssM
+[2026-06-07 18:22:59]   Berhasil via: player_client=web
+[2026-06-07 18:22:59] Lagu: Lagu Santai Viral Tiktok 2026 — Lagu Pop Indonesia Terbaru 2026 | Pop Hits Indonesia 2026 #viral
+[2026-06-07 18:22:59] Streaming: Lagu Santai Viral Tiktok 2026 — Lagu Pop Indonesia Terbaru 2026 | Pop Hits Indonesia 2026 #viral
+[2026-06-07 18:23:00] Menghentikan streamer...
+[2026-06-07 18:23:00] Menghentikan streamer...
+[2026-06-07 18:23:00] Streamer dihentikan.
+[2026-06-07 18:23:28] Memeriksa dependencies...
+[2026-06-07 18:23:28] Dependencies OK
+[2026-06-07 18:23:28] Mengkoneksikan ke Icecast uk24freenew.listen2myradio.com:15849...
+[2026-06-07 18:23:29] Koneksi Icecast OK
+[2026-06-07 18:23:29] Menggunakan fallback player client (web/mweb/tv)
+[2026-06-07 18:23:29] Tips: letakkan cookies.txt untuk hasil terbaik
+[2026-06-07 18:23:29] Dimuat 4 lagu dari playlist
+[2026-06-07 18:23:29] Memulai streaming...
+[2026-06-07 18:23:29] Memproses [1/4]: https://www.youtube.com/watch?v=DAXNhC02onw
+[2026-06-07 18:23:35]   Berhasil via: player_client=web
+[2026-06-07 18:23:35] Lagu: Lagu Santai Viral Tiktok 2026 — Top Indonesia Song 2026 | Lagu Enak Didengar Saat Santai Dan Kerja
+[2026-06-07 18:23:35] Streaming: Lagu Santai Viral Tiktok 2026 — Top Indonesia Song 2026 | Lagu Enak Didengar Saat Santai Dan Kerja
+[2026-06-07 18:23:39] [ffmpeg] [http @ 000001a359e28040] HTTP error 401 Authentication Required
+[2026-06-07 18:23:39] [ffmpeg] [out#0/mp3 @ 000001a358c95300] Error opening output icecast://source:Premium@uk24freenew.listen2myradio.com:15849/stream: Server returned 401 Unauthorized (authorization failed)
+[2026-06-07 18:23:39] [ffmpeg] Error opening output file icecast://source:Premium@uk24freenew.listen2myradio.com:15849/stream.
+[2026-06-07 18:23:39] [ffmpeg] Error opening output files: Server returned 401 Unauthorized (authorization failed)
+[2026-06-07 18:23:39] ffmpeg berhenti dengan kode: 3469724424
+[2026-06-07 18:23:39] Stream error, mencoba lagu berikutnya dalam 3 detik...
+[2026-06-07 18:23:42] Memproses [2/4]: https://www.youtube.com/watch?v=UJUWgTAhIM0
+[2026-06-07 18:23:48]   Berhasil via: player_client=web
+[2026-06-07 18:23:48] Lagu: Lagu Lawas Indonesia Terbaik - Lagu Buat Santai 🎷 | Smooth Jazz Cover by JAZZ KHATULISTIWA
+[2026-06-07 18:23:48] Streaming: Lagu Lawas Indonesia Terbaik - Lagu Buat Santai 🎷 | Smooth Jazz Cover by JAZZ KHATULISTIWA
+[2026-06-07 18:23:52] [ffmpeg] [http @ 00000243708ea6c0] HTTP error 401 Authentication Required
+[2026-06-07 18:23:52] [ffmpeg] [out#0/mp3 @ 0000024370879700] Error opening output icecast://source:Premium@uk24freenew.listen2myradio.com:15849/stream: Server returned 401 Unauthorized (authorization failed)
+[2026-06-07 18:23:52] [ffmpeg] Error opening output file icecast://source:Premium@uk24freenew.listen2myradio.com:15849/stream.
+[2026-06-07 18:23:52] [ffmpeg] Error opening output files: Server returned 401 Unauthorized (authorization failed)
+[2026-06-07 18:23:53] ffmpeg berhenti dengan kode: 3469724424
+[2026-06-07 18:23:53] Stream error, mencoba lagu berikutnya dalam 3 detik...
+[2026-06-07 18:23:56] Memproses [3/4]: https://www.youtube.com/watch?v=0_CXCd0zssM
+[2026-06-07 18:24:01]   Berhasil via: player_client=web
+[2026-06-07 18:24:01] Lagu: Lagu Santai Viral Tiktok 2026 — Lagu Pop Indonesia Terbaru 2026 | Pop Hits Indonesia 2026 #viral
+[2026-06-07 18:24:01] Streaming: Lagu Santai Viral Tiktok 2026 — Lagu Pop Indonesia Terbaru 2026 | Pop Hits Indonesia 2026 #viral
+[2026-06-07 18:24:05] [ffmpeg] [http @ 000001c2d3f8eec0] HTTP error 401 Authentication Required
+[2026-06-07 18:24:05] [ffmpeg] [out#0/mp3 @ 000001c2d3f83500] Error opening output icecast://source:Premium@uk24freenew.listen2myradio.com:15849/stream: Server returned 401 Unauthorized (authorization failed)
+[2026-06-07 18:24:05] [ffmpeg] Error opening output file icecast://source:Premium@uk24freenew.listen2myradio.com:15849/stream.
+[2026-06-07 18:24:05] [ffmpeg] Error opening output files: Server returned 401 Unauthorized (authorization failed)
+[2026-06-07 18:24:06] ffmpeg berhenti dengan kode: 3469724424
+[2026-06-07 18:24:06] Stream error, mencoba lagu berikutnya dalam 3 detik...
+[2026-06-07 18:24:09] Memproses [4/4]: https://www.youtube.com/watch?v=qLHe1suVWYY
+[2026-06-07 18:24:15]   Berhasil via: player_client=web
+[2026-06-07 18:24:15] Lagu: LAGU KENANGAN 2000-AN BAND POP INDONESIA HITS NOSTALGIA [ NIDJI-PETERPAN-D'MASIV-LETTO-GEISHA ]
+[2026-06-07 18:24:15] Streaming: LAGU KENANGAN 2000-AN BAND POP INDONESIA HITS NOSTALGIA [ NIDJI-PETERPAN-D'MASIV-LETTO-GEISHA ]
+[2026-06-07 18:24:18] [ffmpeg] [http @ 000002c5f064e400] HTTP error 401 Authentication Required
+[2026-06-07 18:24:18] [ffmpeg] [out#0/mp3 @ 000002c5f060b6c0] Error opening output icecast://source:Premium@uk24freenew.listen2myradio.com:15849/stream: Server returned 401 Unauthorized (authorization failed)
+[2026-06-07 18:24:18] [ffmpeg] Error opening output file icecast://source:Premium@uk24freenew.listen2myradio.com:15849/stream.
+[2026-06-07 18:24:18] [ffmpeg] Error opening output files: Server returned 401 Unauthorized (authorization failed)
+[2026-06-07 18:24:18] ffmpeg berhenti dengan kode: 3469724424
+[2026-06-07 18:24:18] Stream error, mencoba lagu berikutnya dalam 3 detik...
+[2026-06-07 18:24:21] Playlist selesai, reload dan mengulang dari awal...
+[2026-06-07 18:24:21] Dimuat 4 lagu dari playlist
+[2026-06-07 18:24:21] Memproses [1/4]: https://www.youtube.com/watch?v=DAXNhC02onw
+[2026-06-07 18:24:27]   Berhasil via: player_client=web
+[2026-06-07 18:24:27] Lagu: Lagu Santai Viral Tiktok 2026 — Top Indonesia Song 2026 | Lagu Enak Didengar Saat Santai Dan Kerja
+[2026-06-07 18:24:27] Streaming: Lagu Santai Viral Tiktok 2026 — Top Indonesia Song 2026 | Lagu Enak Didengar Saat Santai Dan Kerja
+[2026-06-07 18:24:32] [ffmpeg] [http @ 000001fb3fa463c0] HTTP error 401 Authentication Required
+[2026-06-07 18:24:32] [ffmpeg] [out#0/mp3 @ 000001fb3fb55280] Error opening output icecast://source:Premium@uk24freenew.listen2myradio.com:15849/stream: Server returned 401 Unauthorized (authorization failed)
+[2026-06-07 18:24:32] [ffmpeg] Error opening output file icecast://source:Premium@uk24freenew.listen2myradio.com:15849/stream.
+[2026-06-07 18:24:32] [ffmpeg] Error opening output files: Server returned 401 Unauthorized (authorization failed)
+[2026-06-07 18:24:32] ffmpeg berhenti dengan kode: 3469724424
+[2026-06-07 18:24:32] Stream error, mencoba lagu berikutnya dalam 3 detik...
+[2026-06-07 18:24:35] Memproses [2/4]: https://www.youtube.com/watch?v=UJUWgTAhIM0
+[2026-06-07 18:24:40]   Berhasil via: player_client=web
+[2026-06-07 18:24:40] Lagu: Lagu Lawas Indonesia Terbaik - Lagu Buat Santai 🎷 | Smooth Jazz Cover by JAZZ KHATULISTIWA
+[2026-06-07 18:24:40] Streaming: Lagu Lawas Indonesia Terbaik - Lagu Buat Santai 🎷 | Smooth Jazz Cover by JAZZ KHATULISTIWA
+[2026-06-07 18:24:40] [ffmpeg] [https @ 00000215b9c8dbc0] HTTP error 403 Forbidden
+[2026-06-07 18:24:40] [ffmpeg] [in#0 @ 00000215b9c92b00] Error opening input: Server returned 403 Forbidden (access denied)
+[2026-06-07 18:24:40] [ffmpeg] Error opening input file https://rr2---sn-2uuxa3vh-2o3e.googlevideo.com/videoplayback?expire=1780853073&ei=8VQlaov2EI_T3LUP0If0YA&ip=2001%3A448a%3Ad071%3A5f%3A3822%3A54ac%3Ac876%3Ae73b&id=o-AOoxd07fdFjyy3I0niY2suufpcN0ACAhncEgMe29T67i&itag=18&source=youtube&requiressl=yes&xpc=EgVo2aDSNQ%3D%3D&cps=725&met=1780831473%2C&mh=Gs&mm=31%2C29&mn=sn-2uuxa3vh-2o3e%2Csn-2o30a5-5h&ms=au%2Crdu&mv=m&mvi=2&pl=54&rms=au%2Cau&initcwndbps=397500&bui=ARmQxEWSI3hLpuLv7EhXEJw9UNIE2Sw2m2FRtpRGKnt25blke0GgJwt_DAWXtDm1A0I-wBumDxy76hJw&spc=SQ-umnkHwZandtVnL49TM01oqs2KCSV1SlnyAjzZ0CS8L-Qrlu8BkMGD4ySM-gXhONFjdE2YR23CKOGk4GBocz1CmNA&vprv=1&svpuc=1&mime=video%2Fmp4&ns=d5pSuMDGJoqQHxXx5EXlpdIV&rqh=1&gir=yes&clen=454192625&ratebypass=yes&dur=10387.980&lmt=1779092988318344&mt=1780831033&fvip=5&fexp=51565116%2C51565681&c=WEB&sefc=1&txp=3308224&n=OKOxGRc7ecu4ng&sparams=expire%2Cei%2Cip%2Cid%2Citag%2Csource%2Crequiressl%2Cxpc%2Cbui%2Cspc%2Cvprv%2Csvpuc%2Cmime%2Cns%2Crqh%2Cgir%2Cclen%2Cratebypass%2Cdur%2Clmt&lsparams=cps%2Cmet%2Cmh%2Cmm%2Cmn%2Cms%2Cmv%2Cmvi%2Cpl%2Crms%2Cinitcwndbps&lsig=APaTxxMwRQIgYt0Qu6frt3x7q2EL_UzVVhQ1v0-8r5HCJd76uoX9MLgCIQD-jVO4kOGWiChN2YMCyo004FzF6xVDpzzri1KCZB1wTQ%3D%3D&sig=AHEqNM4wRQIgOmwdcy_5-yyhFYj7aOu8f2HrPA9eZxwes1ep19bBAFUCIQDjStIRtwGy1z2qNg58zNibeIG05jrtWVjDIdgu6ind-w%3D%3D.
+[2026-06-07 18:24:40] [ffmpeg] Error opening input files: Server returned 403 Forbidden (access denied)
+[2026-06-07 18:24:41] ffmpeg berhenti dengan kode: 3436169992
+[2026-06-07 18:24:41] Stream error, mencoba lagu berikutnya dalam 3 detik...
+[2026-06-07 18:24:44] Memproses [3/4]: https://www.youtube.com/watch?v=0_CXCd0zssM
+[2026-06-07 18:24:49]   Berhasil via: player_client=web
+[2026-06-07 18:24:49] Lagu: Lagu Santai Viral Tiktok 2026 — Lagu Pop Indonesia Terbaru 2026 | Pop Hits Indonesia 2026 #viral
+[2026-06-07 18:24:49] Streaming: Lagu Santai Viral Tiktok 2026 — Lagu Pop Indonesia Terbaru 2026 | Pop Hits Indonesia 2026 #viral
+[2026-06-07 18:24:55] [ffmpeg] [http @ 0000023db4706e00] HTTP error 401 Authentication Required
+[2026-06-07 18:24:55] [ffmpeg] [out#0/mp3 @ 0000023db479fa80] Error opening output icecast://source:Premium@uk24freenew.listen2myradio.com:15849/stream: Server returned 401 Unauthorized (authorization failed)
+[2026-06-07 18:24:55] [ffmpeg] Error opening output file icecast://source:Premium@uk24freenew.listen2myradio.com:15849/stream.
+[2026-06-07 18:24:55] [ffmpeg] Error opening output files: Server returned 401 Unauthorized (authorization failed)
+[2026-06-07 18:24:56] ffmpeg berhenti dengan kode: 3469724424
+[2026-06-07 18:24:56] Stream error, mencoba lagu berikutnya dalam 3 detik...
+[2026-06-07 18:24:59] Memproses [4/4]: https://www.youtube.com/watch?v=qLHe1suVWYY
+[2026-06-07 18:25:06]   Berhasil via: player_client=web
+[2026-06-07 18:25:06] Lagu: LAGU KENANGAN 2000-AN BAND POP INDONESIA HITS NOSTALGIA [ NIDJI-PETERPAN-D'MASIV-LETTO-GEISHA ]
+[2026-06-07 18:25:06] Streaming: LAGU KENANGAN 2000-AN BAND POP INDONESIA HITS NOSTALGIA [ NIDJI-PETERPAN-D'MASIV-LETTO-GEISHA ]
+[2026-06-07 18:25:09] [ffmpeg] [http @ 000001ea7024d480] HTTP error 401 Authentication Required
+[2026-06-07 18:25:09] [ffmpeg] [out#0/mp3 @ 000001ea70236400] Error opening output icecast://source:Premium@uk24freenew.listen2myradio.com:15849/stream: Server returned 401 Unauthorized (authorization failed)
+[2026-06-07 18:25:09] [ffmpeg] Error opening output file icecast://source:Premium@uk24freenew.listen2myradio.com:15849/stream.
+[2026-06-07 18:25:09] [ffmpeg] Error opening output files: Server returned 401 Unauthorized (authorization failed)
+[2026-06-07 18:25:09] ffmpeg berhenti dengan kode: 3469724424
+[2026-06-07 18:25:09] Stream error, mencoba lagu berikutnya dalam 3 detik...
+[2026-06-07 18:25:12] Playlist selesai, reload dan mengulang dari awal...
+[2026-06-07 18:25:12] Dimuat 4 lagu dari playlist
+[2026-06-07 18:25:12] Memproses [1/4]: https://www.youtube.com/watch?v=DAXNhC02onw
+[2026-06-07 18:25:19]   Berhasil via: player_client=web
+[2026-06-07 18:25:19] Lagu: Lagu Santai Viral Tiktok 2026 — Top Indonesia Song 2026 | Lagu Enak Didengar Saat Santai Dan Kerja
+[2026-06-07 18:25:19] Streaming: Lagu Santai Viral Tiktok 2026 — Top Indonesia Song 2026 | Lagu Enak Didengar Saat Santai Dan Kerja
+[2026-06-07 18:25:22] [ffmpeg] [http @ 0000023a1cd26cc0] HTTP error 401 Authentication Required
+[2026-06-07 18:25:22] [ffmpeg] [out#0/mp3 @ 0000023a1c745100] Error opening output icecast://source:Premium@uk24freenew.listen2myradio.com:15849/stream: Server returned 401 Unauthorized (authorization failed)
+[2026-06-07 18:25:22] [ffmpeg] Error opening output file icecast://source:Premium@uk24freenew.listen2myradio.com:15849/stream.
+[2026-06-07 18:25:22] [ffmpeg] Error opening output files: Server returned 401 Unauthorized (authorization failed)
+[2026-06-07 18:25:23] ffmpeg berhenti dengan kode: 3469724424
+[2026-06-07 18:25:23] Stream error, mencoba lagu berikutnya dalam 3 detik...
+[2026-06-07 18:25:26] Memproses [2/4]: https://www.youtube.com/watch?v=UJUWgTAhIM0
+[2026-06-07 18:25:34]   Berhasil via: player_client=web
+[2026-06-07 18:25:34] Lagu: Lagu Lawas Indonesia Terbaik - Lagu Buat Santai 🎷 | Smooth Jazz Cover by JAZZ KHATULISTIWA
+[2026-06-07 18:25:34] Streaming: Lagu Lawas Indonesia Terbaik - Lagu Buat Santai 🎷 | Smooth Jazz Cover by JAZZ KHATULISTIWA
+[2026-06-07 18:25:39] [ffmpeg] [http @ 0000026f2221d940] HTTP error 401 Authentication Required
+[2026-06-07 18:25:39] [ffmpeg] [out#0/mp3 @ 0000026f221ac200] Error opening output icecast://source:Premium@uk24freenew.listen2myradio.com:15849/stream: Server returned 401 Unauthorized (authorization failed)
+[2026-06-07 18:25:39] [ffmpeg] Error opening output file icecast://source:Premium@uk24freenew.listen2myradio.com:15849/stream.
+[2026-06-07 18:25:39] [ffmpeg] Error opening output files: Server returned 401 Unauthorized (authorization failed)
+[2026-06-07 18:25:39] ffmpeg berhenti dengan kode: 3469724424
+[2026-06-07 18:25:39] Stream error, mencoba lagu berikutnya dalam 3 detik...
+[2026-06-07 18:25:42] Memproses [3/4]: https://www.youtube.com/watch?v=0_CXCd0zssM
+[2026-06-07 18:25:48]   Berhasil via: player_client=web
+[2026-06-07 18:25:48] Lagu: Lagu Santai Viral Tiktok 2026 — Lagu Pop Indonesia Terbaru 2026 | Pop Hits Indonesia 2026 #viral
+[2026-06-07 18:25:48] Streaming: Lagu Santai Viral Tiktok 2026 — Lagu Pop Indonesia Terbaru 2026 | Pop Hits Indonesia 2026 #viral
+[2026-06-07 18:25:51] [ffmpeg] [http @ 000001d7b590f040] HTTP error 401 Authentication Required
+[2026-06-07 18:25:51] [ffmpeg] [out#0/mp3 @ 000001d7b50e6800] Error opening output icecast://source:Premium@uk24freenew.listen2myradio.com:15849/stream: Server returned 401 Unauthorized (authorization failed)
+[2026-06-07 18:25:51] [ffmpeg] Error opening output file icecast://source:Premium@uk24freenew.listen2myradio.com:15849/stream.
+[2026-06-07 18:25:51] [ffmpeg] Error opening output files: Server returned 401 Unauthorized (authorization failed)
+[2026-06-07 18:25:51] ffmpeg berhenti dengan kode: 3469724424
+[2026-06-07 18:25:51] Stream error, mencoba lagu berikutnya dalam 3 detik...
+[2026-06-07 18:25:54] Memproses [4/4]: https://www.youtube.com/watch?v=qLHe1suVWYY
+[2026-06-07 18:26:00]   Berhasil via: player_client=web
+[2026-06-07 18:26:00] Lagu: LAGU KENANGAN 2000-AN BAND POP INDONESIA HITS NOSTALGIA [ NIDJI-PETERPAN-D'MASIV-LETTO-GEISHA ]
+[2026-06-07 18:26:00] Streaming: LAGU KENANGAN 2000-AN BAND POP INDONESIA HITS NOSTALGIA [ NIDJI-PETERPAN-D'MASIV-LETTO-GEISHA ]
+[2026-06-07 18:26:03] [ffmpeg] [http @ 0000018cf3d1e400] HTTP error 401 Authentication Required
+[2026-06-07 18:26:03] [ffmpeg] [out#0/mp3 @ 0000018cf3cdb000] Error opening output icecast://source:Premium@uk24freenew.listen2myradio.com:15849/stream: Server returned 401 Unauthorized (authorization failed)
+[2026-06-07 18:26:03] [ffmpeg] Error opening output file icecast://source:Premium@uk24freenew.listen2myradio.com:15849/stream.
+[2026-06-07 18:26:03] [ffmpeg] Error opening output files: Server returned 401 Unauthorized (authorization failed)
+[2026-06-07 18:26:03] ffmpeg berhenti dengan kode: 3469724424
+[2026-06-07 18:26:03] Stream error, mencoba lagu berikutnya dalam 3 detik...
+[2026-06-07 18:26:06] Playlist selesai, reload dan mengulang dari awal...
+[2026-06-07 18:26:06] Dimuat 4 lagu dari playlist
+[2026-06-07 18:26:06] Memproses [1/4]: https://www.youtube.com/watch?v=DAXNhC02onw
+[2026-06-07 18:26:12]   Berhasil via: player_client=web
+[2026-06-07 18:26:12] Lagu: Lagu Santai Viral Tiktok 2026 — Top Indonesia Song 2026 | Lagu Enak Didengar Saat Santai Dan Kerja
+[2026-06-07 18:26:12] Streaming: Lagu Santai Viral Tiktok 2026 — Top Indonesia Song 2026 | Lagu Enak Didengar Saat Santai Dan Kerja
+[2026-06-07 18:26:16] [ffmpeg] [http @ 0000024fb6c86cc0] HTTP error 401 Authentication Required
+[2026-06-07 18:26:16] [ffmpeg] [out#0/mp3 @ 0000024fb66a45c0] Error opening output icecast://source:Premium@uk24freenew.listen2myradio.com:15849/stream: Server returned 401 Unauthorized (authorization failed)
+[2026-06-07 18:26:16] [ffmpeg] Error opening output file icecast://source:Premium@uk24freenew.listen2myradio.com:15849/stream.
+[2026-06-07 18:26:16] [ffmpeg] Error opening output files: Server returned 401 Unauthorized (authorization failed)
+[2026-06-07 18:26:17] ffmpeg berhenti dengan kode: 3469724424
+[2026-06-07 18:26:17] Stream error, mencoba lagu berikutnya dalam 3 detik...
+[2026-06-07 18:26:20] Memproses [2/4]: https://www.youtube.com/watch?v=UJUWgTAhIM0
+[2026-06-07 18:26:26] Menghentikan streamer...
+[2026-06-07 18:26:26] Menghentikan streamer...
+[2026-06-07 18:26:27]   Strategy [1] player_client=web: [0;31mERROR:[0m [youtube] UJUWgTAhIM0: Requested format is not available. Use --list-formats for a list of available f
+[2026-06-07 18:26:29] Menghentikan streamer...
+[2026-06-07 18:26:30] Menghentikan streamer...
+[2026-06-07 18:26:31] Menghentikan streamer...
+[2026-06-07 18:26:31] Menghentikan streamer...
+[2026-06-07 18:26:31] Menghentikan streamer...
+[2026-06-07 18:26:32]   Strategy [2] player_client=mweb: [0;31mERROR:[0m [youtube] UJUWgTAhIM0: Requested format is not available. Use --list-formats for a list of available f
+[2026-06-07 18:26:34] Menghentikan streamer...
+[2026-06-07 18:26:35] Menghentikan streamer...
+[2026-06-07 18:26:35]   Berhasil via: player_client=None
+[2026-06-07 18:26:35] Lagu: Lagu Lawas Indonesia Terbaik - Lagu Buat Santai 🎷 | Smooth Jazz Cover by JAZZ KHATULISTIWA
+[2026-06-07 18:26:35] Streaming: Lagu Lawas Indonesia Terbaik - Lagu Buat Santai 🎷 | Smooth Jazz Cover by JAZZ KHATULISTIWA
+[2026-06-07 18:26:35] Streamer dihentikan.
+[2026-06-07 18:26:39] Memeriksa dependencies...
+[2026-06-07 18:26:42] Dimuat 4 lagu dari playlist
+[2026-06-07 18:26:42] Memproses [1/4]: https://www.youtube.com/watch?v=DAXNhC02onw
+[2026-06-07 18:26:48] [ffmpeg] [https @ 000001e601dddbc0] HTTP error 403 Forbidden
+[2026-06-07 18:26:48] [ffmpeg] [in#0 @ 000001e601de2b00] Error opening input: Server returned 403 Forbidden (access denied)
+[2026-06-07 18:26:48] [ffmpeg] Error opening input file https://rr6---sn-2uuxa3vh-2o3e.googlevideo.com/videoplayback?expire=1780853201&ei=cVUlapGDCdGEjuMPseahkQk&ip=2001%3A448a%3Ad071%3A5f%3A3822%3A54ac%3Ac876%3Ae73b&id=o-AOF-ldCu5dnV_GjwAyAGpJpsPnr2PL_xQ0zu-fqiAsNd&itag=18&source=youtube&requiressl=yes&xpc=EgVo2aDSNQ%3D%3D&cps=879&met=1780831601%2C&mh=Qm&mm=31%2C29&mn=sn-2uuxa3vh-2o3e%2Csn-npoe7ned&ms=au%2Crdu&mv=m&mvi=6&pl=54&rms=au%2Cau&gcr=id&initcwndbps=375000&bui=ARmQxEWPfarajwGLtoSExEuV9o9XcO-VkXuFLY2WGJQe1FqItC_4byT-74zLelM9IrBZGqAtzme5JxSw&spc=SQ-umqtZbKSe8DEEbTrsmPvil2HuJ0n78MDtZgIg7z6inNBSsdG2AwOqwx9Sf0rfPQXtRPrr_0Wwi8DC9rsLFf4tW1M&vprv=1&svpuc=1&mime=video%2Fmp4&ns=FYVK1PXZx_HQks3KJthkxkAV&rqh=1&gir=yes&clen=310833915&ratebypass=yes&dur=5896.986&lmt=1780471964606835&mt=1780831271&fvip=4&fexp=51565116%2C51565682&c=WEB&sefc=1&txp=5538534&n=3uiZ81HlShZtAA&sparams=expire%2Cei%2Cip%2Cid%2Citag%2Csource%2Crequiressl%2Cxpc%2Cgcr%2Cbui%2Cspc%2Cvprv%2Csvpuc%2Cmime%2Cns%2Crqh%2Cgir%2Cclen%2Cratebypass%2Cdur%2Clmt&lsparams=cps%2Cmet%2Cmh%2Cmm%2Cmn%2Cms%2Cmv%2Cmvi%2Cpl%2Crms%2Cinitcwndbps&lsig=APaTxxMwRAIgbvElqGF83UFkFqPMdqE5yaJYphLLeQoSwSpepeqZmZICIHQ_irXmZOMynx70qyCitiE6_6kPE-EOFDF36riUgsV-&sig=AHEqNM4wRgIhAKl9bn5ppqOEkoRmOXSGBt8sqTfQtPNazkinnN6LT9dYAiEA9bwTmA0kQuvHv0Thec09X2UrVzCrHv0ABgEeoSwza2I%3D.
+[2026-06-07 18:26:48] [ffmpeg] Error opening input files: Server returned 403 Forbidden (access denied)
+[2026-06-07 18:26:50] ffmpeg gagal start (exit code 3436169992)
+[2026-06-07 18:26:53] Memproses [2/4]: https://www.youtube.com/watch?v=UJUWgTAhIM0
+[2026-06-07 18:26:58] [ffmpeg] [https @ 0000020acf6cdb40] HTTP error 403 Forbidden
+[2026-06-07 18:26:58] [ffmpeg] [in#0 @ 0000020acf6d2a80] Error opening input: Server returned 403 Forbidden (access denied)
+[2026-06-07 18:26:58] [ffmpeg] Error opening input file https://rr2---sn-2uuxa3vh-2o3e.googlevideo.com/videoplayback?expire=1780853211&ei=e1Ular6XGciV4t4P2b3EEQ&ip=2001%3A448a%3Ad071%3A5f%3A3822%3A54ac%3Ac876%3Ae73b&id=o-AHNnHxUZP2K_VvBjRGqopy92C6AGjUuLI-i8umfgntzc&itag=18&source=youtube&requiressl=yes&xpc=EgVo2aDSNQ%3D%3D&cps=723&met=1780831611%2C&mh=Gs&mm=31%2C29&mn=sn-2uuxa3vh-2o3e%2Csn-2o30ac-5q&ms=au%2Crdu&mv=m&mvi=2&pl=54&rms=au%2Cau&initcwndbps=375000&bui=ARmQxEXiFD6w2qlUEyggVfbb7EnODIyvPvLe1kVZnoRTh60c-EFHOv3simD8_bKt7RVcc43zEFGGCY90&spc=SQ-umplKw95djtLcyKtSCPlj9QK0TwYAZt0EAFN0zFRBV3ST5BqvYCfF_CTH63efX4tGevgufaKkhWkL-mu8z6YCuvA&vprv=1&svpuc=1&mime=video%2Fmp4&ns=sUc_E9YG9OUa_YWAcZUXY14V&rqh=1&gir=yes&clen=454192625&ratebypass=yes&dur=10387.980&lmt=1779092988318344&mt=1780831271&fvip=1&fexp=51565116%2C51565682&c=WEB&sefc=1&txp=3308224&n=hpmhKlBSHUudaA&sparams=expire%2Cei%2Cip%2Cid%2Citag%2Csource%2Crequiressl%2Cxpc%2Cbui%2Cspc%2Cvprv%2Csvpuc%2Cmime%2Cns%2Crqh%2Cgir%2Cclen%2Cratebypass%2Cdur%2Clmt&lsparams=cps%2Cmet%2Cmh%2Cmm%2Cmn%2Cms%2Cmv%2Cmvi%2Cpl%2Crms%2Cinitcwndbps&lsig=APaTxxMwRQIgMiQI_yc6TVLgBpNIiCK7H_KfXhLbIfdx1TIcBFmIcLsCIQCfNE0VTTkJ4N8FibsXmPhWFKyz7R3-TSwPmPk6s0RgSQ%3D%3D&sig=AHEqNM4wRAIgeZwpTJlNhlFPR90uiJpJ6me2XW8t55MoJcTFMRDGQWUCICWUl4g3owmsgk_nylGdWjjbEswLjR8EXvNhqDfOP8Jy.
+[2026-06-07 18:26:58] [ffmpeg] Error opening input files: Server returned 403 Forbidden (access denied)
+[2026-06-07 18:27:00] ffmpeg gagal start (exit code 3436169992)
+[2026-06-07 18:27:03] Memproses [3/4]: https://www.youtube.com/watch?v=0_CXCd0zssM
+[2026-06-07 18:27:14] [ffmpeg] [http @ 000002ad75565ec0] HTTP error 401 Authentication Required
+[2026-06-07 18:27:14] [ffmpeg] [out#0/mp3 @ 000002ad748f5240] Error opening output icecast://source:Premium@uk24freenew.listen2myradio.com:15849/stream: Server returned 401 Unauthorized (authorization failed)
+[2026-06-07 18:27:14] [ffmpeg] Error opening output file icecast://source:Premium@uk24freenew.listen2myradio.com:15849/stream.
+[2026-06-07 18:27:14] [ffmpeg] Error opening output files: Server returned 401 Unauthorized (authorization failed)
+[2026-06-07 18:27:14] ffmpeg berhenti dengan kode: 3469724424
+[2026-06-07 18:27:17] Memproses [4/4]: https://www.youtube.com/watch?v=qLHe1suVWYY
+[2026-06-07 18:27:32] [ffmpeg] [tcp @ 000002752cb457c0] Connection to tcp://uk24freenew.listen2myradio.com:15849 failed: Error number -138 occurred
+[2026-06-07 18:27:32] [ffmpeg] [out#0/mp3 @ 000002752bb68500] Error opening output icecast://source:Premium@uk24freenew.listen2myradio.com:15849/stream: Error number -138 occurred
+[2026-06-07 18:27:32] [ffmpeg] Error opening output file icecast://source:Premium@uk24freenew.listen2myradio.com:15849/stream.
+[2026-06-07 18:27:32] [ffmpeg] Error opening output files: Error number -138 occurred
+[2026-06-07 18:27:32] ffmpeg berhenti dengan kode: 4294967158
+[2026-06-07 18:27:35] Dimuat 4 lagu dari playlist
+[2026-06-07 18:27:35] Memproses [1/4]: https://www.youtube.com/watch?v=DAXNhC02onw
+[2026-06-07 18:27:44] [ffmpeg] [http @ 000002076dee8780] HTTP error 401 Authentication Required
+[2026-06-07 18:27:44] [ffmpeg] [out#0/mp3 @ 000002076de78e00] Error opening output icecast://source:Premium@uk24freenew.listen2myradio.com:15849/stream: Server returned 401 Unauthorized (authorization failed)
+[2026-06-07 18:27:44] [ffmpeg] Error opening output file icecast://source:Premium@uk24freenew.listen2myradio.com:15849/stream.
+[2026-06-07 18:27:44] [ffmpeg] Error opening output files: Server returned 401 Unauthorized (authorization failed)
+[2026-06-07 18:27:45] ffmpeg berhenti dengan kode: 3469724424
+[2026-06-07 18:27:48] Memproses [2/4]: https://www.youtube.com/watch?v=UJUWgTAhIM0
+[2026-06-07 18:27:53] [ffmpeg] [https @ 0000023336f3dbc0] HTTP error 403 Forbidden
+[2026-06-07 18:27:53] [ffmpeg] [in#0 @ 0000023336f42b00] Error opening input: Server returned 403 Forbidden (access denied)
+[2026-06-07 18:27:53] [ffmpeg] Error opening input file https://rr2---sn-2uuxa3vh-2o3e.googlevideo.com/videoplayback?expire=1780853266&ei=sVUlapWdPML33LUP2pmEmAk&ip=2001%3A448a%3Ad071%3A5f%3A3822%3A54ac%3Ac876%3Ae73b&id=o-AD_B0z4eDpa-2XvKoy-Owwz-wEpWY73DfTRRZFYRIlqx&itag=18&source=youtube&requiressl=yes&xpc=EgVo2aDSNQ%3D%3D&cps=713&met=1780831665%2C&mh=Gs&mm=31%2C29&mn=sn-2uuxa3vh-2o3e%2Csn-2o30a5-5h&ms=au%2Crdu&mv=m&mvi=2&pcm2cms=yes&pl=54&rms=au%2Cau&initcwndbps=375000&bui=ARmQxEWMcPC7V8WWEQFSrLCL4Vgof8hOaqH3m80EMnbEqSNL9mHbXq_3d5W-6paL_Aw_r8VssFvhwRBy&spc=SQ-umg29uBevXYX0py7qE-V61QZP2fxqsvcSOV4BNXS3t47b50Db8MMxGB7iP0JYKGViXODZOQT6LZjJUaz1W1a5LIg&vprv=1&svpuc=1&mime=video%2Fmp4&ns=8pR3AaZdJxWqUDI-MMW6kckV&rqh=1&gir=yes&clen=454192625&ratebypass=yes&dur=10387.980&lmt=1779092988318344&mt=1780831271&fvip=5&fexp=51565115%2C51565681&c=WEB&sefc=1&txp=3308224&n=kptdr8TRL3FNgQ&sparams=expire%2Cei%2Cip%2Cid%2Citag%2Csource%2Crequiressl%2Cxpc%2Cbui%2Cspc%2Cvprv%2Csvpuc%2Cmime%2Cns%2Crqh%2Cgir%2Cclen%2Cratebypass%2Cdur%2Clmt&lsparams=cps%2Cmet%2Cmh%2Cmm%2Cmn%2Cms%2Cmv%2Cmvi%2Cpcm2cms%2Cpl%2Crms%2Cinitcwndbps&lsig=APaTxxMwRQIhALye9Pjg4pqmkbihpeNpv3OQCrtTALsMt8EDjF1tq_jHAiAAzUQx5FcLNEa5YxzI5LRjMc0snEplArhpdzs5XNr8qg%3D%3D&sig=AHEqNM4wRgIhAMe2GSjOCys1J0l7z-Fit1CLqFyHbLK5UrDSe9PCkuMWAiEA8VXHAs6PTZj6c1DK5t69dsTtaHnvC-ufHkrv9iEAMoc%3D.
+[2026-06-07 18:27:53] [ffmpeg] Error opening input files: Server returned 403 Forbidden (access denied)
+[2026-06-07 18:27:54] ffmpeg gagal start (exit code 3436169992)
+[2026-06-07 18:28:02] Memeriksa dependencies...
+[2026-06-07 18:28:04] Dimuat 4 lagu dari playlist
+[2026-06-07 18:28:04] Memproses [1/4]: https://www.youtube.com/watch?v=DAXNhC02onw
+[2026-06-07 18:28:10] [ffmpeg] [https @ 000001fb163adb40] HTTP error 403 Forbidden
+[2026-06-07 18:28:10] [ffmpeg] [in#0 @ 000001fb163b2a80] Error opening input: Server returned 403 Forbidden (access denied)
+[2026-06-07 18:28:10] [ffmpeg] Error opening input file https://rr6---sn-2uuxa3vh-2o3e.googlevideo.com/videoplayback?expire=1780853283&ei=w1UlasbwDe_Mg8UPmrq54Ag&ip=2001%3A448a%3Ad071%3A5f%3A3822%3A54ac%3Ac876%3Ae73b&id=o-ALCvHtPX5iBSTdx9zy7M1FdRNCvQLYQ6n0j1oemfhCrn&itag=18&source=youtube&requiressl=yes&xpc=EgVo2aDSNQ%3D%3D&cps=973&met=1780831683%2C&mh=Qm&mm=31%2C29&mn=sn-2uuxa3vh-2o3e%2Csn-npoe7ned&ms=au%2Crdu&mv=m&mvi=6&pl=54&rms=au%2Cau&gcr=id&initcwndbps=375000&bui=ARmQxEWnUpSuWobs0izT_C1q7Pf7DQsSt-hgfY6LQBsg8q967ljW9b-E-l0xr5yiiLKuCiU1Ze5ZtPDn&spc=SQ-umu8PA_Fevh5S0676SNlqy1otqWHgWQ0UOHPp82L0rUB14nKXzAUqEcqOaJyUE7AHzbGbgQrRiZ49bIOGelk_A5U&vprv=1&svpuc=1&mime=video%2Fmp4&ns=dN8nxpgo8dn2gX3oIYAKGtwV&rqh=1&gir=yes&clen=310833915&ratebypass=yes&dur=5896.986&lmt=1780471964606835&mt=1780831271&fvip=4&fexp=51565115%2C51565681&c=WEB&sefc=1&txp=5538534&n=lSzgmecsfbYTyA&sparams=expire%2Cei%2Cip%2Cid%2Citag%2Csource%2Crequiressl%2Cxpc%2Cgcr%2Cbui%2Cspc%2Cvprv%2Csvpuc%2Cmime%2Cns%2Crqh%2Cgir%2Cclen%2Cratebypass%2Cdur%2Clmt&lsparams=cps%2Cmet%2Cmh%2Cmm%2Cmn%2Cms%2Cmv%2Cmvi%2Cpl%2Crms%2Cinitcwndbps&lsig=APaTxxMwRAIgQmS8e2cNakgZ3ISHmbt_58nY-9CYEkcMAodzei1rIV4CICx469HuG7Wrn3trAG-mZYPtwqduzM5IxjsOBKyFaBsu&sig=AHEqNM4wRAIga6c4iFF_TmjZr9iQYMBLsQYDPD6W0KqmRrFy0JA-vgoCIH1uBUiCUn9DiGU7-eabBkEwkz6HFuEU7ROSf1E41lWM.
+[2026-06-07 18:28:10] [ffmpeg] Error opening input files: Server returned 403 Forbidden (access denied)
+[2026-06-07 18:28:12] ffmpeg gagal start (exit code 3436169992)
+[2026-06-07 18:28:15] Memproses [2/4]: https://www.youtube.com/watch?v=UJUWgTAhIM0
+[2026-06-07 18:28:20] [ffmpeg] [https @ 00000272f247dbc0] HTTP error 403 Forbidden
+[2026-06-07 18:28:20] [ffmpeg] [in#0 @ 00000272f2482b00] Error opening input: Server returned 403 Forbidden (access denied)
+[2026-06-07 18:28:20] [ffmpeg] Error opening input file https://rr2---sn-2uuxa3vh-2o3e.googlevideo.com/videoplayback?expire=1780853293&ei=zVUlaoeCD8Gp9fwP1Nfd-Q4&ip=2001%3A448a%3Ad071%3A5f%3A3822%3A54ac%3Ac876%3Ae73b&id=o-AJuaqHDs20cw4YrSnA1u64AwgT92eW6JB5nHX5t12fbd&itag=18&source=youtube&requiressl=yes&xpc=EgVo2aDSNQ%3D%3D&cps=731&met=1780831693%2C&mh=Gs&mm=31%2C29&mn=sn-2uuxa3vh-2o3e%2Csn-2o30ac-5q&ms=au%2Crdu&mv=m&mvi=2&pl=54&rms=au%2Cau&initcwndbps=375000&bui=ARmQxEUdPHfd831PH1nONuezMDfhke2GomVt0brPVvKQFoWidBq1sbGF1m77gGh6ulVGxjBJVctK4Tdl&spc=SQ-umkzR_TBJB2VOJSO_R6FagMBkVAlWyy6LQm9lsO1a0d_Z-HG14lbTQvvHY5PuWCngbmkuW3jrmnldYh1hsansP7I&vprv=1&svpuc=1&mime=video%2Fmp4&ns=L0k1lRp3_D49xkVbeLAR798V&rqh=1&gir=yes&clen=454192625&ratebypass=yes&dur=10387.980&lmt=1779092988318344&mt=1780831271&fvip=1&fexp=51565115%2C51565682&c=WEB&sefc=1&txp=3308224&n=QMhSflwsehn58g&sparams=expire%2Cei%2Cip%2Cid%2Citag%2Csource%2Crequiressl%2Cxpc%2Cbui%2Cspc%2Cvprv%2Csvpuc%2Cmime%2Cns%2Crqh%2Cgir%2Cclen%2Cratebypass%2Cdur%2Clmt&lsparams=cps%2Cmet%2Cmh%2Cmm%2Cmn%2Cms%2Cmv%2Cmvi%2Cpl%2Crms%2Cinitcwndbps&lsig=APaTxxMwRQIgc5cnpVUVBrcl38nqTeAy4KUBb2y4E7XhNZg0DOGhFrQCIQCXui8PMtdweQo8tKoHojjhouorQkMRtU2Y30BYBljQ3A%3D%3D&sig=AHEqNM4wRQIgLlmvj9ludwS1WKqRAqWGGTePcS8P6zafTZ8aBma1w4sCIQDxReRVG2JtnuThX73oxjUdQIds6KxnF1e_T-F5MFt3-A%3D%3D.
+[2026-06-07 18:28:20] [ffmpeg] Error opening input files: Server returned 403 Forbidden (access denied)
+[2026-06-07 18:28:21] ffmpeg gagal start (exit code 3436169992)
+[2026-06-07 18:28:24] Memproses [3/4]: https://www.youtube.com/watch?v=0_CXCd0zssM
+[2026-06-07 18:28:31] [ffmpeg] [http @ 000001b5ab2e3640] HTTP error 401 Authentication Required
+[2026-06-07 18:28:31] [ffmpeg] [out#0/mp3 @ 000001b5aae01d00] Error opening output icecast://source:Premium@uk24freenew.listen2myradio.com:15849/stream: Server returned 401 Unauthorized (authorization failed)
+[2026-06-07 18:28:31] [ffmpeg] Error opening output file icecast://source:Premium@uk24freenew.listen2myradio.com:15849/stream.
+[2026-06-07 18:28:31] [ffmpeg] Error opening output files: Server returned 401 Unauthorized (authorization failed)
+[2026-06-07 18:28:31] ffmpeg berhenti dengan kode: 3469724424
+[2026-06-07 18:28:34] Memproses [4/4]: https://www.youtube.com/watch?v=qLHe1suVWYY
+[2026-06-07 18:28:40] [ffmpeg] [https @ 000001b3d175dbc0] HTTP error 403 Forbidden
+[2026-06-07 18:28:40] [ffmpeg] [in#0 @ 000001b3d1762b00] Error opening input: Server returned 403 Forbidden (access denied)
+[2026-06-07 18:28:40] [ffmpeg] Error opening input file https://rr4---sn-2uuxa3vh-2o3e.googlevideo.com/videoplayback?expire=1780853313&ei=4FUlauToO4ufz7sPnP3J6AU&ip=2001%3A448a%3Ad071%3A5f%3A3822%3A54ac%3Ac876%3Ae73b&id=o-ANUXxlQI-bcny87JMC29cIDCzdvoyo_9olcjlfaTimoN&itag=18&source=youtube&requiressl=yes&xpc=EgVo2aDSNQ%3D%3D&cps=1059&met=1780831712%2C&mh=Ge&mm=31%2C29&mn=sn-2uuxa3vh-2o3e%2Csn-30a7ynl7&ms=au%2Crdu&mv=m&mvi=4&pcm2cms=yes&pl=54&rms=au%2Cau&gcr=id&initcwndbps=375000&bui=ARmQxEVkdIrX8URuC7vkavf1KFoRRkuCgzl5Z5UHs0bM1FIP0mUToJj9K92-dpcypMZJFrpdA-8T6a0R&spc=SQ-umgtlJ23JKDQMnOT2_ileN2PnazFWC-dMes4DGbScfhdgEI2w3ktjPGmYgwkOR84ULhmR8c7CATHTrWizaGdFRHc&vprv=1&svpuc=1&mime=video%2Fmp4&ns=6TnejYhlfGTVQLzOOjJlz0QV&rqh=1&gir=yes&clen=264333362&ratebypass=yes&dur=5478.748&lmt=1780396782082108&mt=1780831271&fvip=5&fexp=51565116%2C51565682&c=WEB&sefc=1&txp=5538534&n=qWpdchyGR0d4GA&sparams=expire%2Cei%2Cip%2Cid%2Citag%2Csource%2Crequiressl%2Cxpc%2Cgcr%2Cbui%2Cspc%2Cvprv%2Csvpuc%2Cmime%2Cns%2Crqh%2Cgir%2Cclen%2Cratebypass%2Cdur%2Clmt&lsparams=cps%2Cmet%2Cmh%2Cmm%2Cmn%2Cms%2Cmv%2Cmvi%2Cpcm2cms%2Cpl%2Crms%2Cinitcwndbps&lsig=APaTxxMwRgIhAKsZehiYYhiIP3LvS8-q2Mv1dXpC25CN2RXqIrLE2hI7AiEA6r7ygRn_5N10JD8PlBj6etc-OmfWI88Ne8dYA5yrok4%3D&sig=AHEqNM4wRgIhAN8hpK5lElSmyn9xnuCjhUiCU9kPhaZzaE5qTWCswaR5AiEAp0x58Jl18q_W-5z88dn1W7FO9tMbx2gpm8Gka-xUlvE%3D.
+[2026-06-07 18:28:40] [ffmpeg] Error opening input files: Server returned 403 Forbidden (access denied)
+[2026-06-07 18:28:42] ffmpeg gagal start (exit code 3436169992)
+[2026-06-07 18:28:45] Dimuat 4 lagu dari playlist
+[2026-06-07 18:28:45] Memproses [1/4]: https://www.youtube.com/watch?v=DAXNhC02onw
+[2026-06-07 18:28:53] [ffmpeg] [http @ 0000019aae7fb680] HTTP error 401 Authentication Required
+[2026-06-07 18:28:53] [ffmpeg] [out#0/mp3 @ 0000019aae69a4c0] Error opening output icecast://source:Premium@uk24freenew.listen2myradio.com:15849/stream: Server returned 401 Unauthorized (authorization failed)
+[2026-06-07 18:28:53] [ffmpeg] Error opening output file icecast://source:Premium@uk24freenew.listen2myradio.com:15849/stream.
+[2026-06-07 18:28:53] [ffmpeg] Error opening output files: Server returned 401 Unauthorized (authorization failed)
+[2026-06-07 18:28:54] ffmpeg berhenti dengan kode: 3469724424
+[2026-06-07 18:28:57] Memproses [2/4]: https://www.youtube.com/watch?v=UJUWgTAhIM0
+[2026-06-07 18:29:01] [ffmpeg] [https @ 000002360314dbc0] HTTP error 403 Forbidden
+[2026-06-07 18:29:01] [ffmpeg] [in#0 @ 0000023603152b00] Error opening input: Server returned 403 Forbidden (access denied)
+[2026-06-07 18:29:01] [ffmpeg] Error opening input file https://rr2---sn-2uuxa3vh-2o3e.googlevideo.com/videoplayback?expire=1780853334&ei=9lUlatHGKM-TssUPorTd4Qg&ip=2001%3A448a%3Ad071%3A5f%3A3822%3A54ac%3Ac876%3Ae73b&id=o-AKWoxhZz5jOI5Pr8scP2bFrZSGVBymNJc8viSzrWEeeU&itag=18&source=youtube&requiressl=yes&xpc=EgVo2aDSNQ%3D%3D&cps=675&met=1780831734%2C&mh=Gs&mm=31%2C29&mn=sn-2uuxa3vh-2o3e%2Csn-2o30ac-5q&ms=au%2Crdu&mv=m&mvi=2&pcm2cms=yes&pl=54&rms=au%2Cau&initcwndbps=372500&bui=ARmQxEX7LNXu6Tz1ySxmMUN7YPhU3krK-jwxkv8zwAe6xsrocYTKdtT0U6-62pnhUhJFruCKd8or2Uen&spc=SQ-umhKQ2I_Bv-Lfthmduh2z_Dtdh1MIK3b2Js6_Koa_zUHmX5FY_prFWbjbKu2jMCEOP0uvG_irOTAGI8JLpnQZLrg&vprv=1&svpuc=1&mime=video%2Fmp4&ns=_JgsrXqFK05VhZZcbuRhOn8V&rqh=1&gir=yes&clen=454192625&ratebypass=yes&dur=10387.980&lmt=1779092988318344&mt=1780831519&fvip=1&fexp=51565116%2C51565681%2C51946837&c=WEB&sefc=1&txp=3308224&n=THYmiZMrYabiQw&sparams=expire%2Cei%2Cip%2Cid%2Citag%2Csource%2Crequiressl%2Cxpc%2Cbui%2Cspc%2Cvprv%2Csvpuc%2Cmime%2Cns%2Crqh%2Cgir%2Cclen%2Cratebypass%2Cdur%2Clmt&lsparams=cps%2Cmet%2Cmh%2Cmm%2Cmn%2Cms%2Cmv%2Cmvi%2Cpcm2cms%2Cpl%2Crms%2Cinitcwndbps&lsig=APaTxxMwRAIgVVo8S9ZwrJU0cPp7qMrdOEsJgo7yD964eIugWGL2c6oCICVhCFRomdeA34nhwsRkoOWgn6gBrgpWfYuy6ylOAqs6&sig=AHEqNM4wRgIhAK5KbH-c0uiEFcZWYlQt6brKuAZqmAMG2FUwHaAh805xAiEAgEaX2l2kwJBzPKSyBIsMdy_Q4qAUJsKbX9JzON-Pe8A%3D.
+[2026-06-07 18:29:01] [ffmpeg] Error opening input files: Server returned 403 Forbidden (access denied)
+[2026-06-07 18:29:03] ffmpeg gagal start (exit code 3436169992)
+[2026-06-07 18:29:06] Memproses [3/4]: https://www.youtube.com/watch?v=0_CXCd0zssM
+[2026-06-07 18:29:13] [ffmpeg] [http @ 000001467c83e940] HTTP error 401 Authentication Required
+[2026-06-07 18:29:13] [ffmpeg] [out#0/mp3 @ 000001467c7f4f80] Error opening output icecast://source:Premium@uk24freenew.listen2myradio.com:15849/stream: Server returned 401 Unauthorized (authorization failed)
+[2026-06-07 18:29:13] [ffmpeg] Error opening output file icecast://source:Premium@uk24freenew.listen2myradio.com:15849/stream.
+[2026-06-07 18:29:13] [ffmpeg] Error opening output files: Server returned 401 Unauthorized (authorization failed)
+[2026-06-07 18:29:14] ffmpeg berhenti dengan kode: 3469724424
+[2026-06-07 18:29:17] Memproses [4/4]: https://www.youtube.com/watch?v=qLHe1suVWYY
+[2026-06-07 18:29:21] [ffmpeg] [https @ 000001a161bfdbc0] HTTP error 403 Forbidden
+[2026-06-07 18:29:21] [ffmpeg] [in#0 @ 000001a161c02b00] Error opening input: Server returned 403 Forbidden (access denied)
+[2026-06-07 18:29:21] [ffmpeg] Error opening input file https://rr4---sn-2uuxa3vh-2o3e.googlevideo.com/videoplayback?expire=1780853354&ei=ClYlatWnIpnT3LUP7fC4sQw&ip=2001%3A448a%3Ad071%3A5f%3A3822%3A54ac%3Ac876%3Ae73b&id=o-AFN87BOj8HHp1fWHaaotbBA6GTNVhxvNbzkGFIV8zYPD&itag=18&source=youtube&requiressl=yes&xpc=EgVo2aDSNQ%3D%3D&cps=564&met=1780831754%2C&mh=Ge&mm=31%2C29&mn=sn-2uuxa3vh-2o3e%2Csn-30a7rnek&ms=au%2Crdu&mv=m&mvi=4&pcm2cms=yes&pl=54&rms=au%2Cau&gcr=id&initcwndbps=375000&bui=ARmQxEXrQdNOk_2NnIgRt4bjaod3bFMlXyVU1xVr0SgUACs1XRNLiQ7JST7OvtV4KQ4om46yy_NiHWJn&spc=SQ-ummpS3J6A6cIkFo4faY_HBG7Z8AhjMUndhpXxzT8CDzN93XHcOreLMr1XUTfmXxBCZ5xrtCUzmdUDQ84ylS2eIZQ&vprv=1&svpuc=1&mime=video%2Fmp4&ns=XN_3xnfs5gnZ6cigDFfCzX8V&rqh=1&gir=yes&clen=264333362&ratebypass=yes&dur=5478.748&lmt=1780396782082108&mt=1780831271&fvip=4&fexp=51565115%2C51565682%2C51958250&c=WEB&sefc=1&txp=5538534&n=SrFv--s9cXvCFg&sparams=expire%2Cei%2Cip%2Cid%2Citag%2Csource%2Crequiressl%2Cxpc%2Cgcr%2Cbui%2Cspc%2Cvprv%2Csvpuc%2Cmime%2Cns%2Crqh%2Cgir%2Cclen%2Cratebypass%2Cdur%2Clmt&lsparams=cps%2Cmet%2Cmh%2Cmm%2Cmn%2Cms%2Cmv%2Cmvi%2Cpcm2cms%2Cpl%2Crms%2Cinitcwndbps&lsig=APaTxxMwRQIhAPxJpShQPHB4BZkt9qQx4Qwmmxlvo9MrQtPXTwWTKyGDAiA-mBAwToe0OSyqLWi1DR328HWG4El4khW7Nd6h41bNmQ%3D%3D&sig=AHEqNM4wRAIgGAAIYgRvuEoeQuUuun1h41l7K4X0gwTaasrephXaKksCIGOSKpoFYIg-Y-jvuy9bxUIcvqf5cPCH_aeoNEuDBS8U.
+[2026-06-07 18:29:21] [ffmpeg] Error opening input files: Server returned 403 Forbidden (access denied)
+[2026-06-07 18:29:23] ffmpeg gagal start (exit code 3436169992)
+[2026-06-07 18:29:26] Dimuat 4 lagu dari playlist
+[2026-06-07 18:29:26] Memproses [1/4]: https://www.youtube.com/watch?v=DAXNhC02onw
+[2026-06-07 18:29:32] [ffmpeg] [https @ 000002b0378cdbc0] HTTP error 403 Forbidden
+[2026-06-07 18:29:32] [ffmpeg] [in#0 @ 000002b0378d2b00] Error opening input: Server returned 403 Forbidden (access denied)
+[2026-06-07 18:29:32] [ffmpeg] Error opening input file https://rr6---sn-2uuxa3vh-2o3e.googlevideo.com/videoplayback?expire=1780853365&ei=FVYlas3MA6W3juMP0o-JgQ8&ip=2001%3A448a%3Ad071%3A5f%3A3822%3A54ac%3Ac876%3Ae73b&id=o-ACva0UpDffj5wYPbCCGKtvmWWDI7KMA5vNSSXoLu6_Nk&itag=18&source=youtube&requiressl=yes&xpc=EgVo2aDSNQ%3D%3D&cps=891&met=1780831765%2C&mh=Qm&mm=31%2C29&mn=sn-2uuxa3vh-2o3e%2Csn-npoe7ned&ms=au%2Crdu&mv=m&mvi=6&pl=54&rms=au%2Cau&gcr=id&initcwndbps=375000&bui=ARmQxEWdlb6mam7_7TnTr3IZ5iKTyz_58IWF59Qqu0pSdS-bgb2jCkfw1bFmITkiMA2rwmzlsi8MWmV4&spc=SQ-umqUOQbwqUolffH7niYkLNFxAMzfNtGI81LKT1YOR-f71DMl54tjAVCTTRW4J1xG-JyO5kPYJbIw1pgVDUTAqMvc&vprv=1&svpuc=1&mime=video%2Fmp4&ns=q8oF-KXC33647qZMdZ6qx6EV&rqh=1&gir=yes&clen=310833915&ratebypass=yes&dur=5896.986&lmt=1780471964606835&mt=1780831271&fvip=4&fexp=51565116%2C51565682&c=WEB&sefc=1&txp=5538534&n=YnO8v4Ga_UqNMw&sparams=expire%2Cei%2Cip%2Cid%2Citag%2Csource%2Crequiressl%2Cxpc%2Cgcr%2Cbui%2Cspc%2Cvprv%2Csvpuc%2Cmime%2Cns%2Crqh%2Cgir%2Cclen%2Cratebypass%2Cdur%2Clmt&lsparams=cps%2Cmet%2Cmh%2Cmm%2Cmn%2Cms%2Cmv%2Cmvi%2Cpl%2Crms%2Cinitcwndbps&lsig=APaTxxMwRQIgYUD-6cRjTIX0EN7eclgImiEswjYt1-tk8VEJS1kVTTUCIQD73EAkVrDonSpolnJXoz9OPaD0bQnsOB5ZHoOdC41ciw%3D%3D&sig=AHEqNM4wRAIgIMef5Zt7xj1LwJzrJ2jApHMaAxIGqhiqQAIhoEdn1nwCICOONuLhAkJWlI62QCnMEq9z5TJiWiUx2Es7FstZ9gCp.
+[2026-06-07 18:29:32] [ffmpeg] Error opening input files: Server returned 403 Forbidden (access denied)
+[2026-06-07 18:29:34] ffmpeg gagal start (exit code 3436169992)
+[2026-06-07 18:29:37] Memproses [2/4]: https://www.youtube.com/watch?v=UJUWgTAhIM0
+[2026-06-07 18:29:47] [ffmpeg] [http @ 00000127aa9ff840] HTTP error 401 Authentication Required
+[2026-06-07 18:29:47] [ffmpeg] [out#0/mp3 @ 00000127aa9d74c0] Error opening output icecast://source:Premium@uk24freenew.listen2myradio.com:15849/stream: Server returned 401 Unauthorized (authorization failed)
+[2026-06-07 18:29:47] [ffmpeg] Error opening output file icecast://source:Premium@uk24freenew.listen2myradio.com:15849/stream.
+[2026-06-07 18:29:47] [ffmpeg] Error opening output files: Server returned 401 Unauthorized (authorization failed)
+[2026-06-07 18:29:48] ffmpeg berhenti dengan kode: 3469724424
+[2026-06-07 18:29:51] Memproses [3/4]: https://www.youtube.com/watch?v=0_CXCd0zssM
+[2026-06-07 18:29:57] [ffmpeg] [http @ 000001b67dce3040] HTTP error 401 Authentication Required
+[2026-06-07 18:29:57] [ffmpeg] [out#0/mp3 @ 000001b67d801540] Error opening output icecast://source:Premium@uk24freenew.listen2myradio.com:15849/stream: Server returned 401 Unauthorized (authorization failed)
+[2026-06-07 18:29:57] [ffmpeg] Error opening output file icecast://source:Premium@uk24freenew.listen2myradio.com:15849/stream.
+[2026-06-07 18:29:57] [ffmpeg] Error opening output files: Server returned 401 Unauthorized (authorization failed)
+[2026-06-07 18:29:58] ffmpeg berhenti dengan kode: 3469724424
+[2026-06-07 18:30:01] Memproses [4/4]: https://www.youtube.com/watch?v=qLHe1suVWYY
+[2026-06-07 18:30:05] [ffmpeg] [https @ 0000022ce57cdbc0] HTTP error 403 Forbidden
+[2026-06-07 18:30:05] [ffmpeg] [in#0 @ 0000022ce57d2b00] Error opening input: Server returned 403 Forbidden (access denied)
+[2026-06-07 18:30:05] [ffmpeg] Error opening input file https://rr4---sn-2uuxa3vh-2o3e.googlevideo.com/videoplayback?expire=1780853399&ei=N1YlaqadDImK3LUPxc3T4Qs&ip=2001%3A448a%3Ad071%3A5f%3A3822%3A54ac%3Ac876%3Ae73b&id=o-ALSMVC6N_C3XEFe9n4Om-NDXwMuwTi59mS2yW2bni5DJ&itag=18&source=youtube&requiressl=yes&xpc=EgVo2aDSNQ%3D%3D&cps=968&met=1780831799%2C&mh=Ge&mm=31%2C29&mn=sn-2uuxa3vh-2o3e%2Csn-30a7ynl7&ms=au%2Crdu&mv=m&mvi=4&pl=54&rms=au%2Cau&gcr=id&initcwndbps=375000&bui=ARmQxEXfVvapxIoW6CO7HOcVXIwiXbiCp-u0W0S5umwblRTnbhRLiVKICL33tU_zEskMRTZU6gcj5bbs&spc=SQ-umgtHcwsImdQS9vWYDjnFrlBcgmPu1JjT_fOlIJXbMP2q4_CpNxoznCgHlqgNOFheKCfSChJbvF3Kjve6Emi-ccw&vprv=1&svpuc=1&mime=video%2Fmp4&ns=fIIOouxrcrJok9ys-K3ro0AV&rqh=1&gir=yes&clen=264333362&ratebypass=yes&dur=5478.748&lmt=1780396782082108&mt=1780831271&fvip=5&fexp=51565116%2C51565681&c=WEB&sefc=1&txp=5538534&n=aeVmJpINZFaogg&sparams=expire%2Cei%2Cip%2Cid%2Citag%2Csource%2Crequiressl%2Cxpc%2Cgcr%2Cbui%2Cspc%2Cvprv%2Csvpuc%2Cmime%2Cns%2Crqh%2Cgir%2Cclen%2Cratebypass%2Cdur%2Clmt&lsparams=cps%2Cmet%2Cmh%2Cmm%2Cmn%2Cms%2Cmv%2Cmvi%2Cpl%2Crms%2Cinitcwndbps&lsig=APaTxxMwRAIgat0ZzVLdH8quDZo84v7BHzyg7JzSdPKJ_ITKfuwIPYoCIHq7LhW0CqyxCeo1gNr6bJ47IdW367tb0ECXUKRz9RSQ&sig=AHEqNM4wRgIhANFG8IZzws7NpCKCslbo1hz1AJ0er4IrGJ5BEZBCeGWNAiEAkyFqgrmupwjyqeB397M2ISQUGGvkDPo98CUYhBotb2s%3D.
+[2026-06-07 18:30:05] [ffmpeg] Error opening input files: Server returned 403 Forbidden (access denied)
+[2026-06-07 18:30:07] ffmpeg gagal start (exit code 3436169992)
+[2026-06-07 18:30:10] Dimuat 4 lagu dari playlist
+[2026-06-07 18:30:10] Memproses [1/4]: https://www.youtube.com/watch?v=DAXNhC02onw
+[2026-06-07 18:30:16] [ffmpeg] [https @ 0000021850b9dc40] HTTP error 403 Forbidden
+[2026-06-07 18:30:16] [ffmpeg] [in#0 @ 0000021850ba2b80] Error opening input: Server returned 403 Forbidden (access denied)
+[2026-06-07 18:30:16] [ffmpeg] Error opening input file https://rr6---sn-2uuxa3vh-2o3e.googlevideo.com/videoplayback?expire=1780853409&ei=QVYlar-CAtHi9fwPwMeRsQw&ip=2001%3A448a%3Ad071%3A5f%3A3822%3A54ac%3Ac876%3Ae73b&id=o-ADj4ebDCAJ6ldggkPSfD_-B86vyoX0Qq1LIYdXy4clcn&itag=18&source=youtube&requiressl=yes&xpc=EgVo2aDSNQ%3D%3D&cps=897&met=1780831809%2C&mh=Qm&mm=31%2C29&mn=sn-2uuxa3vh-2o3e%2Csn-npoe7ned&ms=au%2Crdu&mv=m&mvi=6&pcm2cms=yes&pl=54&rms=au%2Cau&pcm2=yes&gcr=id&initcwndbps=375000&bui=ARmQxEX9cQ5hebHn6qOo74P_YwPLDOg6vadvlNEnCQJwrcTdw6r-eqEQUUKa1aeea2rmUYOVFS_4zRd7&spc=SQ-umjPIV-Ytxwn2XfeHibrEvA4vP9Q5dvoM4-scRDETnsZCsTk8XCMAJufQ7XuFqgwN773NTLmDhjc8o2nVgbm3dXo&vprv=1&svpuc=1&mime=video%2Fmp4&ns=BEz_gsT6w-_ltAw5pxTguUoV&rqh=1&gir=yes&clen=310833915&ratebypass=yes&dur=5896.986&lmt=1780471964606835&mt=1780831271&fvip=4&fexp=51565115%2C51565681&c=WEB&sefc=1&txp=5538534&n=N2HTJq5ip6S7aA&sparams=expire%2Cei%2Cip%2Cid%2Citag%2Csource%2Crequiressl%2Cxpc%2Cpcm2%2Cgcr%2Cbui%2Cspc%2Cvprv%2Csvpuc%2Cmime%2Cns%2Crqh%2Cgir%2Cclen%2Cratebypass%2Cdur%2Clmt&lsparams=cps%2Cmet%2Cmh%2Cmm%2Cmn%2Cms%2Cmv%2Cmvi%2Cpcm2cms%2Cpl%2Crms%2Cinitcwndbps&lsig=APaTxxMwRQIhAK-GkGC2XNZsbFovYAzzXlI_zGqJw19JFWxSLZxZGarAAiB5lxqBFh-c8sB4Ep9bGno6CJzzQLcHVKSbCwJBQy6Erg%3D%3D&sig=AHEqNM4wRQIhAK12F0kxRSJBmauoQRsG-FvIf628uM86hTL5AyKSVw0zAiAQAIYyNPkp4JcFPxiISCDLQk_bxbfkzPhT4XSKi0fj3A%3D%3D.
+[2026-06-07 18:30:16] [ffmpeg] Error opening input files: Server returned 403 Forbidden (access denied)
+[2026-06-07 18:30:18] ffmpeg gagal start (exit code 3436169992)
+[2026-06-07 18:30:21] Memproses [2/4]: https://www.youtube.com/watch?v=UJUWgTAhIM0
+[2026-06-07 18:30:26] [ffmpeg] [https @ 0000013d15ccdb40] HTTP error 403 Forbidden
+[2026-06-07 18:30:26] [ffmpeg] [in#0 @ 0000013d15cd2a80] Error opening input: Server returned 403 Forbidden (access denied)
+[2026-06-07 18:30:27] [ffmpeg] Error opening input file https://rr2---sn-2uuxa3vh-2o3e.googlevideo.com/videoplayback?expire=1780853419&ei=S1YlaoD-BvqcssUPi63syQ8&ip=2001%3A448a%3Ad071%3A5f%3A3822%3A54ac%3Ac876%3Ae73b&id=o-AMQAEIIT2oN-p_scEuOyeCI-W1JAyRAlXNEHSwIgIHOh&itag=18&source=youtube&requiressl=yes&xpc=EgVo2aDSNQ%3D%3D&cps=726&met=1780831819%2C&mh=Gs&mm=31%2C29&mn=sn-2uuxa3vh-2o3e%2Csn-2o30ac-5q&ms=au%2Crdu&mv=m&mvi=2&pl=54&rms=au%2Cau&initcwndbps=375000&bui=ARmQxEUOyWhIwWd1K5GhPj-megOBdwNSpXj9odwHbjArJUgPjLEs5zefhSstlaTThAZ7EThb81fUq2vC&spc=SQ-umh2uVPjGqz7cx9vYyllsJjgq8DEnzREvj99Mi3vbFwiynz3fRN_jMGwc9xq4sp0txrfmwEXT5GoH35wm7VjquHw&vprv=1&svpuc=1&mime=video%2Fmp4&ns=AdvI4wUQmlPihymX10UzalsV&rqh=1&gir=yes&clen=454192625&ratebypass=yes&dur=10387.980&lmt=1779092988318344&mt=1780831271&fvip=1&fexp=51565116%2C51565681&c=WEB&sefc=1&txp=3308224&n=zAAOZkeK6yExGA&sparams=expire%2Cei%2Cip%2Cid%2Citag%2Csource%2Crequiressl%2Cxpc%2Cbui%2Cspc%2Cvprv%2Csvpuc%2Cmime%2Cns%2Crqh%2Cgir%2Cclen%2Cratebypass%2Cdur%2Clmt&lsparams=cps%2Cmet%2Cmh%2Cmm%2Cmn%2Cms%2Cmv%2Cmvi%2Cpl%2Crms%2Cinitcwndbps&lsig=APaTxxMwRAIgENAVIiSYvNRdyozEAm0kt6JJBWM5a0X8rRmugjoslrACIFcx2xUbGg8ZMmr5cntn--i4Sktko3DW8mmwxajSk-fq&sig=AHEqNM4wRgIhAOWz-merux5fltkwypKIGc0PMkpsPCYvLSbMJg4nAyZSAiEAhaD6c5AYaCj5RmG7f_CB5D_NqXIHF9KU42LfnbJMF8I%3D.
+[2026-06-07 18:30:27] [ffmpeg] Error opening input files: Server returned 403 Forbidden (access denied)
+[2026-06-07 18:30:28] ffmpeg gagal start (exit code 3436169992)
+[2026-06-07 18:30:31] Memproses [3/4]: https://www.youtube.com/watch?v=0_CXCd0zssM
+[2026-06-07 18:30:40] [ffmpeg] [http @ 00000279567d6ec0] HTTP error 401 Authentication Required
+[2026-06-07 18:30:40] [ffmpeg] [out#0/mp3 @ 000002795612b180] Error opening output icecast://source:Premium@uk24freenew.listen2myradio.com:15849/stream: Server returned 401 Unauthorized (authorization failed)
+[2026-06-07 18:30:40] [ffmpeg] Error opening output file icecast://source:Premium@uk24freenew.listen2myradio.com:15849/stream.
+[2026-06-07 18:30:40] [ffmpeg] Error opening output files: Server returned 401 Unauthorized (authorization failed)
+[2026-06-07 18:30:40] ffmpeg berhenti dengan kode: 3469724424
+[2026-06-07 18:30:43] Memproses [4/4]: https://www.youtube.com/watch?v=qLHe1suVWYY
+[2026-06-07 18:30:49] [ffmpeg] [https @ 000002777eecdbc0] HTTP error 403 Forbidden
+[2026-06-07 18:30:49] [ffmpeg] [in#0 @ 000002777eed2b00] Error opening input: Server returned 403 Forbidden (access denied)
+[2026-06-07 18:30:49] [ffmpeg] Error opening input file https://rr4---sn-2uuxa3vh-2o3e.googlevideo.com/videoplayback?expire=1780853442&ei=YVYlaubbOs3-g8UPvN6ZwA8&ip=2001%3A448a%3Ad071%3A5f%3A3822%3A54ac%3Ac876%3Ae73b&id=o-AIfOjAlDyI89P6NbtJ6mWADoXQktQWw31wC0jaaNYH8m&itag=18&source=youtube&requiressl=yes&xpc=EgVo2aDSNQ%3D%3D&cps=964&met=1780831841%2C&mh=Ge&mm=31%2C29&mn=sn-2uuxa3vh-2o3e%2Csn-30a7rnek&ms=au%2Crdu&mv=m&mvi=4&pl=54&rms=au%2Cau&gcr=id&initcwndbps=372500&bui=ARmQxEW8YfjZWE4XLgroSFuucyyuhD_SKlZmvNAgWEdj52II5G8KyM6-puoXQjDhpEFPu7SytWMOV4co&spc=SQ-umtCUbxHcFyDBYRDw7ftzAR26GYG5rZRd3_q8BMXWw6MHAIPGaz__Oc5QN0xcs4kwADoYGD4FGf6rbUjdElxY1TM&vprv=1&svpuc=1&mime=video%2Fmp4&ns=olUSn4HEQv1S-kvbb31OCUYV&rqh=1&gir=yes&clen=264333362&ratebypass=yes&dur=5478.748&lmt=1780396782082108&mt=1780831519&fvip=4&fexp=51565115%2C51565681%2C51958249&c=WEB&sefc=1&txp=5538534&n=0UJQ-4wAdMJ8XQ&sparams=expire%2Cei%2Cip%2Cid%2Citag%2Csource%2Crequiressl%2Cxpc%2Cgcr%2Cbui%2Cspc%2Cvprv%2Csvpuc%2Cmime%2Cns%2Crqh%2Cgir%2Cclen%2Cratebypass%2Cdur%2Clmt&lsparams=cps%2Cmet%2Cmh%2Cmm%2Cmn%2Cms%2Cmv%2Cmvi%2Cpl%2Crms%2Cinitcwndbps&lsig=APaTxxMwRAIgazHjkp8RG3PAdNf4wtoFS9jL2zyxMYWA_i5k6lGn56cCIBSjusXJk0Ed27dAITq6xTTSRzXQ2HN-Y3jBMn8hkmZ8&sig=AHEqNM4wRQIhANbkewU09Ksa9UN9LDCC9i-ew0h11uJpykP7uQT6cGYsAiAuej5KGqVL4_5qZX8cdBVkGVfJ1dlhcEnlGC7UuGY5Yw%3D%3D.
+[2026-06-07 18:30:49] [ffmpeg] Error opening input files: Server returned 403 Forbidden (access denied)
+[2026-06-07 18:30:51] ffmpeg gagal start (exit code 3436169992)
+[2026-06-07 18:30:54] Dimuat 4 lagu dari playlist
+[2026-06-07 18:30:54] Memproses [1/4]: https://www.youtube.com/watch?v=DAXNhC02onw
+[2026-06-07 18:31:02] [ffmpeg] [http @ 000001653bd38400] HTTP error 401 Authentication Required
+[2026-06-07 18:31:02] [ffmpeg] [out#0/mp3 @ 000001653bcdb140] Error opening output icecast://source:Premium@uk24freenew.listen2myradio.com:15849/stream: Server returned 401 Unauthorized (authorization failed)
+[2026-06-07 18:31:02] [ffmpeg] Error opening output file icecast://source:Premium@uk24freenew.listen2myradio.com:15849/stream.
+[2026-06-07 18:31:02] [ffmpeg] Error opening output files: Server returned 401 Unauthorized (authorization failed)
+[2026-06-07 18:31:02] ffmpeg berhenti dengan kode: 3469724424
+[2026-06-07 18:31:05] Memproses [2/4]: https://www.youtube.com/watch?v=UJUWgTAhIM0
+[2026-06-07 18:31:10] [ffmpeg] [https @ 00000209bb65dbc0] HTTP error 403 Forbidden
+[2026-06-07 18:31:10] [ffmpeg] [in#0 @ 00000209bb662b00] Error opening input: Server returned 403 Forbidden (access denied)
+[2026-06-07 18:31:10] [ffmpeg] Error opening input file https://rr2---sn-2uuxa3vh-2o3e.googlevideo.com/videoplayback?expire=1780853464&ei=d1YlaqKVN6W3juMP5oH86AY&ip=2001%3A448a%3Ad071%3A5f%3A3822%3A54ac%3Ac876%3Ae73b&id=o-AIKNUZA5_hcLbivyHiQFQ0bdO3nZcP9yrZAD9AzM6758&itag=18&source=youtube&requiressl=yes&xpc=EgVo2aDSNQ%3D%3D&cps=724&met=1780831863%2C&mh=Gs&mm=31%2C29&mn=sn-2uuxa3vh-2o3e%2Csn-2o30ac-5q&ms=au%2Crdu&mv=m&mvi=2&pcm2cms=yes&pl=54&rms=au%2Cau&initcwndbps=372500&bui=ARmQxEVcGOOKmvfZVhz3DmXHbhsmETw3RuYRGa09D77BwIDpl6kgP9spNr-aKuZSPNEYIidQsMnj7lUJ&spc=SQ-umncAbqBz1NFK2wBUNpPUd9QO7t2TbK_St-tWpPi_hiU8GYvxUp_PcxRErcO0P7ETjYhXaRc0W8KRZwYvg5a4fxo&vprv=1&svpuc=1&mime=video%2Fmp4&ns=HCTWib3CPuJLeuCDdJihBSMV&rqh=1&gir=yes&clen=454192625&ratebypass=yes&dur=10387.980&lmt=1779092988318344&mt=1780831519&fvip=1&fexp=51565115%2C51565681&c=WEB&sefc=1&txp=3308224&n=jqTvsD8_vM3UNg&sparams=expire%2Cei%2Cip%2Cid%2Citag%2Csource%2Crequiressl%2Cxpc%2Cbui%2Cspc%2Cvprv%2Csvpuc%2Cmime%2Cns%2Crqh%2Cgir%2Cclen%2Cratebypass%2Cdur%2Clmt&lsparams=cps%2Cmet%2Cmh%2Cmm%2Cmn%2Cms%2Cmv%2Cmvi%2Cpcm2cms%2Cpl%2Crms%2Cinitcwndbps&lsig=APaTxxMwRQIgW4j98IYES_3TIVd-P5KTBmoVwIBGTb-vI_B-s_8_ycUCIQDjuEiuFewMmL9ZKOT7l01wQnhbEy1FDfNelxR4OtLXuQ%3D%3D&sig=AHEqNM4wRAIgGGj7laYqV3-xyLk4Jfw3CYHQ3M7jZrL-NRBpvluDC8ICIDkINTM8GXz7sMpkHlzbjMeb37zqdTwD6w9PjeUyBX7h.
+[2026-06-07 18:31:10] [ffmpeg] Error opening input files: Server returned 403 Forbidden (access denied)
+[2026-06-07 18:31:12] ffmpeg gagal start (exit code 3436169992)
+[2026-06-07 18:31:15] Memproses [3/4]: https://www.youtube.com/watch?v=0_CXCd0zssM
+[2026-06-07 18:31:25] [ffmpeg] [http @ 000001962d026ec0] HTTP error 401 Authentication Required
+[2026-06-07 18:31:25] [ffmpeg] [out#0/mp3 @ 000001962c97b940] Error opening output icecast://source:Premium@uk24freenew.listen2myradio.com:15849/stream: Server returned 401 Unauthorized (authorization failed)
+[2026-06-07 18:31:25] [ffmpeg] Error opening output file icecast://source:Premium@uk24freenew.listen2myradio.com:15849/stream.
+[2026-06-07 18:31:25] [ffmpeg] Error opening output files: Server returned 401 Unauthorized (authorization failed)
+[2026-06-07 18:31:25] ffmpeg berhenti dengan kode: 3469724424
+[2026-06-07 18:31:28] Memproses [4/4]: https://www.youtube.com/watch?v=qLHe1suVWYY
+[2026-06-07 18:31:34] [ffmpeg] [https @ 0000027799cbdbc0] HTTP error 403 Forbidden
+[2026-06-07 18:31:34] [ffmpeg] [in#0 @ 0000027799cc2b00] Error opening input: Server returned 403 Forbidden (access denied)
+[2026-06-07 18:31:34] [ffmpeg] Error opening input file https://rr4---sn-2uuxa3vh-2o3e.googlevideo.com/videoplayback?expire=1780853487&ei=j1YlavWJHYvn3LUP2MDGqAw&ip=2001%3A448a%3Ad071%3A5f%3A3822%3A54ac%3Ac876%3Ae73b&id=o-AJMkJdPjUDmGQPu31LT7PJBKAzzvOYt-f6ewfCgK4mML&itag=18&source=youtube&requiressl=yes&xpc=EgVo2aDSNQ%3D%3D&cps=980&met=1780831887%2C&mh=Ge&mm=31%2C29&mn=sn-2uuxa3vh-2o3e%2Csn-30a7rnek&ms=au%2Crdu&mv=m&mvi=4&pl=54&rms=au%2Cau&gcr=id&initcwndbps=372500&bui=ARmQxEXBJGvrvXphtLFfMzaGxpySynaJGVcTEKfiGHJVQMsqiGe2_f3ByNisQ95TooD-_TfTYNCjYM1Y&spc=SQ-umpQBhIb4HzH8uBoqGQHtfr-qRRutrrTWSc31JDhDUOpxx3-LEjKtWhR4iMSSQ_rBXrotJztTO-kH8IXuWLzJH-s&vprv=1&svpuc=1&mime=video%2Fmp4&ns=_PlWZKS1gzV3k51G7Q9SfLUV&rqh=1&gir=yes&clen=264333362&ratebypass=yes&dur=5478.748&lmt=1780396782082108&mt=1780831519&fvip=4&fexp=51565115%2C51565681&c=WEB&sefc=1&txp=5538534&n=7Au7yyWJdT_xXQ&sparams=expire%2Cei%2Cip%2Cid%2Citag%2Csource%2Crequiressl%2Cxpc%2Cgcr%2Cbui%2Cspc%2Cvprv%2Csvpuc%2Cmime%2Cns%2Crqh%2Cgir%2Cclen%2Cratebypass%2Cdur%2Clmt&lsparams=cps%2Cmet%2Cmh%2Cmm%2Cmn%2Cms%2Cmv%2Cmvi%2Cpl%2Crms%2Cinitcwndbps&lsig=APaTxxMwRgIhAMCJ6XP91Ki8hMSdULxuQkrnbirnlB3X2LvEX6KFRQGBAiEA-Wg3z9LtTqxxoclEyjTRB8nXzjtWvN3TWB0DHrYgs4U%3D&sig=AHEqNM4wRQIgB1DyU2mLLt2sZ5_3IsuGZAaleK39J4DIWWJEOljXOtUCIQD0L6ZAbMkvQx8kFrI8_tLvXvBf2RD-IGGVDWNs_IGcqA%3D%3D.
+[2026-06-07 18:31:34] [ffmpeg] Error opening input files: Server returned 403 Forbidden (access denied)
+[2026-06-07 18:31:36] ffmpeg gagal start (exit code 3436169992)
+[2026-06-07 18:31:39] Dimuat 4 lagu dari playlist
+[2026-06-07 18:31:39] Memproses [1/4]: https://www.youtube.com/watch?v=DAXNhC02onw
+[2026-06-07 18:31:45] [ffmpeg] [https @ 00000296f965dbc0] HTTP error 403 Forbidden
+[2026-06-07 18:31:45] [ffmpeg] [in#0 @ 00000296f9662b00] Error opening input: Server returned 403 Forbidden (access denied)
+[2026-06-07 18:31:45] [ffmpeg] Error opening input file https://rr6---sn-2uuxa3vh-2o3e.googlevideo.com/videoplayback?expire=1780853498&ei=mlYlaoPiFs6assUP67ru0Ak&ip=2001%3A448a%3Ad071%3A5f%3A3822%3A54ac%3Ac876%3Ae73b&id=o-AOpxdOmTCaQlN04bSUHguTLErkFtBDjEi9bO8AfyCGJt&itag=18&source=youtube&requiressl=yes&xpc=EgVo2aDSNQ%3D%3D&cps=898&met=1780831898%2C&mh=Qm&mm=31%2C29&mn=sn-2uuxa3vh-2o3e%2Csn-npoe7ned&ms=au%2Crdu&mv=m&mvi=6&pl=54&rms=au%2Cau&gcr=id&initcwndbps=372500&bui=ARmQxEU-81KMaIM9o2klq2v5TLW9cbswdk4hYDYn-wNViAjGzouMg5Bs3pLkGWMNJJwBTjJeCY8zCsdI&spc=SQ-umrhJc4lKbeVTLhI9_mUmuiRiSq0IIz7PN5bVAEizX6jf6f7I0w80XMdq9_bqLaETkOUGmuygt5rEERIXzzWZ6NA&vprv=1&svpuc=1&mime=video%2Fmp4&ns=hSx4U2JjMCjn2KWz_bHH-sQV&rqh=1&gir=yes&clen=310833915&ratebypass=yes&dur=5896.986&lmt=1780471964606835&mt=1780831519&fvip=4&fexp=51565115%2C51565681&c=WEB&sefc=1&txp=5538534&n=58AvHmZWZaSw4Q&sparams=expire%2Cei%2Cip%2Cid%2Citag%2Csource%2Crequiressl%2Cxpc%2Cgcr%2Cbui%2Cspc%2Cvprv%2Csvpuc%2Cmime%2Cns%2Crqh%2Cgir%2Cclen%2Cratebypass%2Cdur%2Clmt&lsparams=cps%2Cmet%2Cmh%2Cmm%2Cmn%2Cms%2Cmv%2Cmvi%2Cpl%2Crms%2Cinitcwndbps&lsig=APaTxxMwRgIhAJhiFhM1Io3XscSZjIOHQo27d03BhIxA7hlJdM8uq5bzAiEAkkqeoR1zpnQzHch8QCDP4OVKwRsIa2B4XPlWlsgABuE%3D&sig=AHEqNM4wRQIgLSzY6AiRSk_QtjblM-0ARv5QMshkQQJxBi5ielxETvkCIQCCDAtWp4ueWv0HTEkqyvDaYT9hAU2vzr-wbm2QtpKquQ%3D%3D.
+[2026-06-07 18:31:45] [ffmpeg] Error opening input files: Server returned 403 Forbidden (access denied)
+[2026-06-07 18:31:47] ffmpeg gagal start (exit code 3436169992)
+[2026-06-07 18:31:50] Memproses [2/4]: https://www.youtube.com/watch?v=UJUWgTAhIM0
+[2026-06-07 18:31:55] [ffmpeg] [https @ 000001e72b75dbc0] HTTP error 403 Forbidden
+[2026-06-07 18:31:55] [ffmpeg] [in#0 @ 000001e72b762b00] Error opening input: Server returned 403 Forbidden (access denied)
+[2026-06-07 18:31:55] [ffmpeg] Error opening input file https://rr2---sn-2uuxa3vh-2o3e.googlevideo.com/videoplayback?expire=1780853508&ei=pFYlauXUMoes9fwP_-PJkQk&ip=2001%3A448a%3Ad071%3A5f%3A3822%3A54ac%3Ac876%3Ae73b&id=o-AFchtxVwqQ2njXkg-afRAESSSpaB_Wqs7Ypnl4FcxG9L&itag=18&source=youtube&requiressl=yes&xpc=EgVo2aDSNQ%3D%3D&cps=807&met=1780831908%2C&mh=Gs&mm=31%2C29&mn=sn-2uuxa3vh-2o3e%2Csn-2o30a5-5h&ms=au%2Crdu&mv=m&mvi=2&pl=54&rms=au%2Cau&initcwndbps=372500&bui=ARmQxEVbfEYqgq2OWjCmH9l4n9L8IliZzGMr9Pi-o_B6Qu3k8jYiAEQlQkCvxjRbzlg0T4kkUqyI2AFw&spc=SQ-umho-EI2k1_9a_5V93_fpDmhSJqqVOLEiAeRZ3X2eO8caBoBGhEUYRk89ZDAoeV-hYrLs_-uApv6DQQyzW7Xd_HM&vprv=1&svpuc=1&mime=video%2Fmp4&ns=sqM2IrfWPbAyVluZIF_TWNAV&rqh=1&gir=yes&clen=454192625&ratebypass=yes&dur=10387.980&lmt=1779092988318344&mt=1780831519&fvip=5&fexp=51565115%2C51565681&c=WEB&sefc=1&txp=3308224&n=ixdpkFOiGN2arA&sparams=expire%2Cei%2Cip%2Cid%2Citag%2Csource%2Crequiressl%2Cxpc%2Cbui%2Cspc%2Cvprv%2Csvpuc%2Cmime%2Cns%2Crqh%2Cgir%2Cclen%2Cratebypass%2Cdur%2Clmt&lsparams=cps%2Cmet%2Cmh%2Cmm%2Cmn%2Cms%2Cmv%2Cmvi%2Cpl%2Crms%2Cinitcwndbps&lsig=APaTxxMwRQIhAPXJJrAkpIwVrVz3f89xHWQoF1xaOZ9ajs4lWZUkob4qAiAKz0U32CQXDlwi9NhYn1moQJmSdtLZCPHzN2BFwZOwXw%3D%3D&sig=AHEqNM4wRQIgE_KwN7pc2fvxSMPDNfmmqw_ZgjUJClQ--pU8-AGAIzoCIQCE3AGk8YQ60dpBacJ9uutcDum250QMcYfJnk9aB2-nPw%3D%3D.
+[2026-06-07 18:31:55] [ffmpeg] Error opening input files: Server returned 403 Forbidden (access denied)
+[2026-06-07 18:31:57] ffmpeg gagal start (exit code 3436169992)
+[2026-06-07 18:32:00] Memproses [3/4]: https://www.youtube.com/watch?v=0_CXCd0zssM
+[2026-06-07 18:32:08] [ffmpeg] [http @ 000001b1db556ec0] HTTP error 401 Authentication Required
+[2026-06-07 18:32:08] [ffmpeg] [out#0/mp3 @ 000001b1daeaa1c0] Error opening output icecast://source:Premium@uk24freenew.listen2myradio.com:15849/stream: Server returned 401 Unauthorized (authorization failed)
+[2026-06-07 18:32:09] [ffmpeg] Error opening output file icecast://source:Premium@uk24freenew.listen2myradio.com:15849/stream.
+[2026-06-07 18:32:09] [ffmpeg] Error opening output files: Server returned 401 Unauthorized (authorization failed)
+[2026-06-07 18:32:09] ffmpeg berhenti dengan kode: 3469724424
+[2026-06-07 18:32:12] Memproses [4/4]: https://www.youtube.com/watch?v=qLHe1suVWYY
+[2026-06-07 18:32:18] [ffmpeg] [https @ 00000291852ddbc0] HTTP error 403 Forbidden
+[2026-06-07 18:32:18] [ffmpeg] [in#0 @ 00000291852e2b00] Error opening input: Server returned 403 Forbidden (access denied)
+[2026-06-07 18:32:18] [ffmpeg] Error opening input file https://rr4---sn-2uuxa3vh-2o3e.googlevideo.com/videoplayback?expire=1780853531&ei=u1YlaruOBb-B9fwP3NPRyQY&ip=2001%3A448a%3Ad071%3A5f%3A3822%3A54ac%3Ac876%3Ae73b&id=o-ADwacTzt1hvN_tRNHpbpofZF28aCEYQIGxmaLgvh7YV1&itag=18&source=youtube&requiressl=yes&xpc=EgVo2aDSNQ%3D%3D&cps=1050&met=1780831931%2C&mh=Ge&mm=31%2C29&mn=sn-2uuxa3vh-2o3e%2Csn-30a7rnek&ms=au%2Crdu&mv=m&mvi=4&pl=54&rms=au%2Cau&gcr=id&initcwndbps=372500&bui=ARmQxEWbDf4CLVNEQO9wEKbZZLyJOpuy-M1vNn0jPXkK8IJMxUYAFWKYr5kitNwJPwUkoz9Ceg_ucSgU&spc=SQ-umvXGFHjHzOWd-WjH_ysjGz2E1V_yO56m6v2sXpxiWKloDd26XZ0PbICFrXC3AurFj6yASrF5mP6_WLuAwgC3y1U&vprv=1&svpuc=1&mime=video%2Fmp4&ns=_Y8SRrg9k65fl8wQy8O1yIMV&rqh=1&gir=yes&clen=264333362&ratebypass=yes&dur=5478.748&lmt=1780396782082108&mt=1780831519&fvip=4&fexp=51565115%2C51565681&c=WEB&sefc=1&txp=5538534&n=9L8Pi7Nk1fad9g&sparams=expire%2Cei%2Cip%2Cid%2Citag%2Csource%2Crequiressl%2Cxpc%2Cgcr%2Cbui%2Cspc%2Cvprv%2Csvpuc%2Cmime%2Cns%2Crqh%2Cgir%2Cclen%2Cratebypass%2Cdur%2Clmt&lsparams=cps%2Cmet%2Cmh%2Cmm%2Cmn%2Cms%2Cmv%2Cmvi%2Cpl%2Crms%2Cinitcwndbps&lsig=APaTxxMwRgIhAOXGT-NnBH44QubuhWVOc1P7_F6-lh1ZP1mlKJVNYWicAiEArhBAHTU3JAfEvEV_PHj2UnRhpxUgEZoZEvwPufNPfOw%3D&sig=AHEqNM4wRQIgT2Ade0Ecvx_YS4gJlrG1OlCAgB_1ePerH8IxPAZQRN4CIQDNheODEMKcV6fYbbIdI5wK8eDONDkpUvlI6JPefpp0Vw%3D%3D.
+[2026-06-07 18:32:18] [ffmpeg] Error opening input files: Server returned 403 Forbidden (access denied)
+[2026-06-07 18:32:19] ffmpeg gagal start (exit code 3436169992)
+[2026-06-07 18:32:22] Dimuat 4 lagu dari playlist
+[2026-06-07 18:32:22] Memproses [1/4]: https://www.youtube.com/watch?v=DAXNhC02onw
+[2026-06-07 18:32:28] [ffmpeg] [https @ 0000012b02afdbc0] HTTP error 403 Forbidden
+[2026-06-07 18:32:28] [ffmpeg] [in#0 @ 0000012b02b02b00] Error opening input: Server returned 403 Forbidden (access denied)
+[2026-06-07 18:32:28] [ffmpeg] Error opening input file https://rr6---sn-2uuxa3vh-2o3e.googlevideo.com/videoplayback?expire=1780853541&ei=xFYlar2dNdyK9fwP9ePE4AU&ip=2001%3A448a%3Ad071%3A5f%3A3822%3A54ac%3Ac876%3Ae73b&id=o-AOgXr-7cuI6iM06vTg_2TMk8P1tUPPqW7T6rH9FJ7Ln9&itag=18&source=youtube&requiressl=yes&xpc=EgVo2aDSNQ%3D%3D&cps=889&met=1780831940%2C&mh=Qm&mm=31%2C29&mn=sn-2uuxa3vh-2o3e%2Csn-npoe7ned&ms=au%2Crdu&mv=m&mvi=6&pl=54&rms=au%2Cau&gcr=id&initcwndbps=372500&bui=ARmQxEW_6A_9S-MWV9-5E0aQ0cbQxX8MI_HisaU_AA86OYgBpsSupDk7FBMs2Eho8WB7xnY13pjWEsYW&spc=SQ-umltywcXBO04akaksPtFlJ8-frAQHhDPH-laRJjwafQWMNkk0BpFRp4aUlMpXSQhFoXmcOJflwI6ZpuY9pC8DROA&vprv=1&svpuc=1&mime=video%2Fmp4&ns=qVKCWci0zw1LzynaqkVAdCYV&rqh=1&gir=yes&clen=310833915&ratebypass=yes&dur=5896.986&lmt=1780471964606835&mt=1780831519&fvip=4&fexp=51565115%2C51565682&c=WEB&sefc=1&txp=5538534&n=KF6AVFQ6KrPF1Q&sparams=expire%2Cei%2Cip%2Cid%2Citag%2Csource%2Crequiressl%2Cxpc%2Cgcr%2Cbui%2Cspc%2Cvprv%2Csvpuc%2Cmime%2Cns%2Crqh%2Cgir%2Cclen%2Cratebypass%2Cdur%2Clmt&lsparams=cps%2Cmet%2Cmh%2Cmm%2Cmn%2Cms%2Cmv%2Cmvi%2Cpl%2Crms%2Cinitcwndbps&lsig=APaTxxMwRAIgQzX0Rd_kUOVxddYt7gj4iwjlHP7Xtdm9PTpoAlCviCUCIDYmt3y-SbpWImi0Fjus-Fs-4ufx3ZQ31lvLLy_QCnoX&sig=AHEqNM4wRgIhAKyesRcrKuNXuwpWB5CvWY7-HQHt9Ou-JkCP1bm4IOnVAiEA2xYGb3DLio-kpOeAJVT3GFhtP_2IT78O-VEEJV8jJhk%3D.
+[2026-06-07 18:32:28] [ffmpeg] Error opening input files: Server returned 403 Forbidden (access denied)
+[2026-06-07 18:32:29] ffmpeg gagal start (exit code 3436169992)
+[2026-06-07 18:32:32] Memproses [2/4]: https://www.youtube.com/watch?v=UJUWgTAhIM0
+[2026-06-07 18:32:40] [ffmpeg] [https @ 000001b3baeedbc0] HTTP error 403 Forbidden
+[2026-06-07 18:32:40] [ffmpeg] [in#0 @ 000001b3baef2b00] Error opening input: Server returned 403 Forbidden (access denied)
+[2026-06-07 18:32:40] [ffmpeg] Error opening input file https://rr2---sn-2uuxa3vh-2o3e.googlevideo.com/videoplayback?expire=1780853553&ei=0VYlaszsCOvDssUPztC3CA&ip=2001%3A448a%3Ad071%3A5f%3A3822%3A54ac%3Ac876%3Ae73b&id=o-AGUBCc7b8lbe_A9so-pxt1i5cYD15-kRv0wvkBOhpeFy&itag=18&source=youtube&requiressl=yes&xpc=EgVo2aDSNQ%3D%3D&cps=717&met=1780831953%2C&mh=Gs&mm=31%2C29&mn=sn-2uuxa3vh-2o3e%2Csn-2o30a5-5h&ms=au%2Crdu&mv=m&mvi=2&pl=54&rms=au%2Cau&initcwndbps=372500&bui=ARmQxEXpwyS8rSiTMyVjkMucNS0_BZ2_ADdyPxh-C1FquzrUnyqW4yjwmVGF_C17SIor15HMtaJq4BUy&spc=SQ-umtQ4zWzME_bXjLTwNZxctus9_tZWcwR6qCuJBo-1o2ePwnQWPV387n-QAGfFd_YcHHgIH_jr3rPPSoYESpEnXiY&vprv=1&svpuc=1&mime=video%2Fmp4&ns=QWJ7lXJGUGtR4RdiSFE9DaEV&rqh=1&gir=yes&clen=454192625&ratebypass=yes&dur=10387.980&lmt=1779092988318344&mt=1780831519&fvip=5&fexp=51565115%2C51565682&c=WEB&sefc=1&txp=3308224&n=7FQo6kBCyLJyUQ&sparams=expire%2Cei%2Cip%2Cid%2Citag%2Csource%2Crequiressl%2Cxpc%2Cbui%2Cspc%2Cvprv%2Csvpuc%2Cmime%2Cns%2Crqh%2Cgir%2Cclen%2Cratebypass%2Cdur%2Clmt&lsparams=cps%2Cmet%2Cmh%2Cmm%2Cmn%2Cms%2Cmv%2Cmvi%2Cpl%2Crms%2Cinitcwndbps&lsig=APaTxxMwRQIhAPow-vfSFkSxIUWKzYecZ_UcZE4IIAuYnl9YRBvBSOJLAiBWQT0khcfyQFWXTLvX067bCGfC_XR2doF9IAAINEX1zQ%3D%3D&sig=AHEqNM4wRQIgbTO2tI6ecaLvCIqQl5EWowvIyzjlG0TRaD3GIM2WEDsCIQDsfqhD9PaPUDr4V5JDFuEJ_mRCVMwzqeo96w0Pbfvd_g%3D%3D.
+[2026-06-07 18:32:40] [ffmpeg] Error opening input files: Server returned 403 Forbidden (access denied)
+[2026-06-07 18:32:42] ffmpeg gagal start (exit code 3436169992)
+[2026-06-07 18:32:45] Memproses [3/4]: https://www.youtube.com/watch?v=0_CXCd0zssM
+[2026-06-07 18:32:57] [ffmpeg] [http @ 00000213bc77e940] HTTP error 401 Authentication Required
+[2026-06-07 18:32:57] [ffmpeg] [out#0/mp3 @ 00000213bc7351c0] Error opening output icecast://source:Premium@uk24freenew.listen2myradio.com:15849/stream: Server returned 401 Unauthorized (authorization failed)
+[2026-06-07 18:32:57] [ffmpeg] Error opening output file icecast://source:Premium@uk24freenew.listen2myradio.com:15849/stream.
+[2026-06-07 18:32:57] [ffmpeg] Error opening output files: Server returned 401 Unauthorized (authorization failed)
+[2026-06-07 18:32:57] ffmpeg berhenti dengan kode: 3469724424
+[2026-06-07 18:33:00] Memproses [4/4]: https://www.youtube.com/watch?v=qLHe1suVWYY
+[2026-06-07 18:33:10] [ffmpeg] [http @ 000002101c7ae400] HTTP error 401 Authentication Required
+[2026-06-07 18:33:10] [ffmpeg] [out#0/mp3 @ 000002101c76b000] Error opening output icecast://source:Premium@uk24freenew.listen2myradio.com:15849/stream: Server returned 401 Unauthorized (authorization failed)
+[2026-06-07 18:33:10] [ffmpeg] Error opening output file icecast://source:Premium@uk24freenew.listen2myradio.com:15849/stream.
+[2026-06-07 18:33:10] [ffmpeg] Error opening output files: Server returned 401 Unauthorized (authorization failed)
+[2026-06-07 18:33:11] ffmpeg berhenti dengan kode: 3469724424
+[2026-06-07 18:33:14] Dimuat 4 lagu dari playlist
+[2026-06-07 18:33:14] Memproses [1/4]: https://www.youtube.com/watch?v=DAXNhC02onw
+[2026-06-07 18:33:27] [ffmpeg] [http @ 0000027daec7b680] HTTP error 401 Authentication Required
+[2026-06-07 18:33:27] [ffmpeg] [out#0/mp3 @ 0000027daeb1a180] Error opening output icecast://source:Premium@uk24freenew.listen2myradio.com:15849/stream: Server returned 401 Unauthorized (authorization failed)
+[2026-06-07 18:33:27] [ffmpeg] Error opening output file icecast://source:Premium@uk24freenew.listen2myradio.com:15849/stream.
+[2026-06-07 18:33:27] [ffmpeg] Error opening output files: Server returned 401 Unauthorized (authorization failed)
+[2026-06-07 18:33:28] ffmpeg berhenti dengan kode: 3469724424
+[2026-06-07 18:33:31] Memproses [2/4]: https://www.youtube.com/watch?v=UJUWgTAhIM0
+[2026-06-07 18:33:36] [ffmpeg] [https @ 00000206aa42dbc0] HTTP error 403 Forbidden
+[2026-06-07 18:33:36] [ffmpeg] [in#0 @ 00000206aa432b00] Error opening input: Server returned 403 Forbidden (access denied)
+[2026-06-07 18:33:36] [ffmpeg] Error opening input file https://rr2---sn-2uuxa3vh-2o3e.googlevideo.com/videoplayback?expire=1780853609&ei=CFclaorzOamgssUP9rimgAk&ip=2001%3A448a%3Ad071%3A5f%3A3822%3A54ac%3Ac876%3Ae73b&id=o-AI97vWPRdjkor2SPUxBbLbMPepcuVYfvAF4ha_2TfJp3&itag=18&source=youtube&requiressl=yes&xpc=EgVo2aDSNQ%3D%3D&cps=720&met=1780832008%2C&mh=Gs&mm=31%2C29&mn=sn-2uuxa3vh-2o3e%2Csn-2o30ac-5q&ms=au%2Crdu&mv=m&mvi=2&pl=54&rms=au%2Cau&initcwndbps=372500&bui=ARmQxEWze-u__mlCsBsJcezJKokGNUEPBwiYVrL9UJ6HHeWQKRXLSk2J7Xv8ix-F-yRNjB8Hz61cq8zp&spc=SQ-umpZtHNQow2wQoxWt09FbFAkHKLI9y8H6D2pMMz-p-r6jTLiDwpnetMsk7M3PmfSA4negc6fvVK4UE7eIhgCmJyI&vprv=1&svpuc=1&mime=video%2Fmp4&ns=SU8p0EJMIoJr7CsIXG76Y2QV&rqh=1&gir=yes&clen=454192625&ratebypass=yes&dur=10387.980&lmt=1779092988318344&mt=1780831519&fvip=1&fexp=51565116%2C51565681&c=WEB&sefc=1&txp=3308224&n=bEBkFV-wwofh2A&sparams=expire%2Cei%2Cip%2Cid%2Citag%2Csource%2Crequiressl%2Cxpc%2Cbui%2Cspc%2Cvprv%2Csvpuc%2Cmime%2Cns%2Crqh%2Cgir%2Cclen%2Cratebypass%2Cdur%2Clmt&lsparams=cps%2Cmet%2Cmh%2Cmm%2Cmn%2Cms%2Cmv%2Cmvi%2Cpl%2Crms%2Cinitcwndbps&lsig=APaTxxMwRgIhAJGSuKWKKpWD9jVz-5ZJ2cbbjSyYsfXu6Qd4kVoSgADbAiEArYr1fhUN9XAFrMswsQuHWOivhiTWM1ilFWWdOZlvVaU%3D&sig=AHEqNM4wRQIgBNxFinfN22klNTQ21mE3B8gBcATPyvQi14sIy8wdbFQCIQCel0IwQ9LO8AHV3Tdsdjm5yrOMVSBTAQ7kLhsrVS2XWQ%3D%3D.
+[2026-06-07 18:33:36] [ffmpeg] Error opening input files: Server returned 403 Forbidden (access denied)
+[2026-06-07 18:33:38] ffmpeg gagal start (exit code 3436169992)
+[2026-06-07 18:33:41] Memproses [3/4]: https://www.youtube.com/watch?v=0_CXCd0zssM
+[2026-06-07 18:33:50] [ffmpeg] [http @ 00000208ee8e6ec0] HTTP error 401 Authentication Required
+[2026-06-07 18:33:50] [ffmpeg] [out#0/mp3 @ 00000208ee23a080] Error opening output icecast://source:Premium@uk24freenew.listen2myradio.com:15849/stream: Server returned 401 Unauthorized (authorization failed)
+[2026-06-07 18:33:50] [ffmpeg] Error opening output file icecast://source:Premium@uk24freenew.listen2myradio.com:15849/stream.
+[2026-06-07 18:33:50] [ffmpeg] Error opening output files: Server returned 401 Unauthorized (authorization failed)
+[2026-06-07 18:33:50] ffmpeg berhenti dengan kode: 3469724424
+[2026-06-07 18:33:53] Memproses [4/4]: https://www.youtube.com/watch?v=qLHe1suVWYY
+[2026-06-07 18:34:01] [ffmpeg] [http @ 00000179288dd480] HTTP error 401 Authentication Required
+[2026-06-07 18:34:01] [ffmpeg] [out#0/mp3 @ 00000179288c6500] Error opening output icecast://source:Premium@uk24freenew.listen2myradio.com:15849/stream: Server returned 401 Unauthorized (authorization failed)
+[2026-06-07 18:34:01] [ffmpeg] Error opening output file icecast://source:Premium@uk24freenew.listen2myradio.com:15849/stream.
+[2026-06-07 18:34:01] [ffmpeg] Error opening output files: Server returned 401 Unauthorized (authorization failed)
+[2026-06-07 18:34:02] ffmpeg berhenti dengan kode: 3469724424
+[2026-06-07 18:34:05] Dimuat 4 lagu dari playlist
+[2026-06-07 18:34:05] Memproses [1/4]: https://www.youtube.com/watch?v=DAXNhC02onw
+[2026-06-07 18:34:11] [ffmpeg] [https @ 000001a19a0ddbc0] HTTP error 403 Forbidden
+[2026-06-07 18:34:11] [ffmpeg] [in#0 @ 000001a19a0e2b00] Error opening input: Server returned 403 Forbidden (access denied)
+[2026-06-07 18:34:11] [ffmpeg] Error opening input file https://rr6---sn-2uuxa3vh-2o3e.googlevideo.com/videoplayback?expire=1780853644&ei=LFclauGqCYibssUPxObW4Q8&ip=2001%3A448a%3Ad071%3A5f%3A3822%3A54ac%3Ac876%3Ae73b&id=o-AKavmGgZe7PNn24CA5tG67M_3FWCHLGBwZa4u2wIdiJC&itag=18&source=youtube&requiressl=yes&xpc=EgVo2aDSNQ%3D%3D&cps=884&met=1780832044%2C&mh=Qm&mm=31%2C29&mn=sn-2uuxa3vh-2o3e%2Csn-npoe7ned&ms=au%2Crdu&mv=m&mvi=6&pl=54&rms=au%2Cau&gcr=id&initcwndbps=372500&bui=ARmQxEU2iJeaOkdC7eFH2mjNCe_Kia6BEeg2WuN2g1EYja-7k5eZmkhGlAjI1groRknXf5VUXB00d9dI&spc=SQ-umqzo7iqLNUT6c0npgyQOF9S_PGHJlojVD7UXjBdvEs_aCg-f4uEhMkX9V2Cw7iVPQiNGhODG2ijSAFC-7Z1_q3s&vprv=1&svpuc=1&mime=video%2Fmp4&ns=iEtBuzw5PhhWuox9uBLVzfoV&rqh=1&gir=yes&clen=310833915&ratebypass=yes&dur=5896.986&lmt=1780471964606835&mt=1780831519&fvip=4&fexp=51565116%2C51565681&c=WEB&sefc=1&txp=5538534&n=EM6T-jljR1REdw&sparams=expire%2Cei%2Cip%2Cid%2Citag%2Csource%2Crequiressl%2Cxpc%2Cgcr%2Cbui%2Cspc%2Cvprv%2Csvpuc%2Cmime%2Cns%2Crqh%2Cgir%2Cclen%2Cratebypass%2Cdur%2Clmt&lsparams=cps%2Cmet%2Cmh%2Cmm%2Cmn%2Cms%2Cmv%2Cmvi%2Cpl%2Crms%2Cinitcwndbps&lsig=APaTxxMwRQIgVQY_tQ1ONkcBNMqhlbaDn5Zy0A6w-42Uky4yRrI0WT0CIQCO3EahLYHiZ_CkLsjGUeIEcl-uVjJlkMG4INMsn2KbbA%3D%3D&sig=AHEqNM4wRQIhAI8_pzYPDK50EUtqpHHIwV6bzrnNS25Uta8C0yj_XALHAiBp6OS-kBzPLP0bz-v31DYZX2r160aGD-CKtCvMcWuKag%3D%3D.
+[2026-06-07 18:34:11] [ffmpeg] Error opening input files: Server returned 403 Forbidden (access denied)
+[2026-06-07 18:34:13] ffmpeg gagal start (exit code 3436169992)
+[2026-06-07 18:34:16] Memproses [2/4]: https://www.youtube.com/watch?v=UJUWgTAhIM0
+[2026-06-07 18:34:21] [ffmpeg] [https @ 000001f60830dbc0] HTTP error 403 Forbidden
+[2026-06-07 18:34:21] [ffmpeg] [in#0 @ 000001f608312b00] Error opening input: Server returned 403 Forbidden (access denied)
+[2026-06-07 18:34:21] [ffmpeg] Error opening input file https://rr2---sn-2uuxa3vh-2o3e.googlevideo.com/videoplayback?expire=1780853653&ei=NVclavLcMs-sz7sP7faaIA&ip=2001%3A448a%3Ad071%3A5f%3A3822%3A54ac%3Ac876%3Ae73b&id=o-ABj6jjGc8VBWfIF55uam5DWM7aFaR5V28TgGZXbEWyuR&itag=18&source=youtube&requiressl=yes&xpc=EgVo2aDSNQ%3D%3D&cps=333&met=1780832053%2C&mh=Gs&mm=31%2C29&mn=sn-2uuxa3vh-2o3e%2Csn-2o30ac-5q&ms=au%2Crdu&mv=m&mvi=2&pl=54&rms=au%2Cau&initcwndbps=375000&bui=ARmQxEW-ZcSW89BkbLa21Ohe5AB_VEf2MGsd04BJUms5aYKmCBn3iLZd3jXGVGoQVRVkH_dzeI2Pe6EP&spc=SQ-ummpizWp0GAXol7EBEitFx86BjQnLFrkusWNkOoszwpPx2Z1p1BN88P3cr6yi6RfH9QyOc64PdnqgL8e6MJy8jVg&vprv=1&svpuc=1&mime=video%2Fmp4&ns=mropOeUxJuCtJWjwl-vps60V&rqh=1&gir=yes&clen=454192625&ratebypass=yes&dur=10387.980&lmt=1779092988318344&mt=1780831777&fvip=1&fexp=51565115%2C51565681&c=WEB&sefc=1&txp=3308224&n=awj8QQnXbosL7A&sparams=expire%2Cei%2Cip%2Cid%2Citag%2Csource%2Crequiressl%2Cxpc%2Cbui%2Cspc%2Cvprv%2Csvpuc%2Cmime%2Cns%2Crqh%2Cgir%2Cclen%2Cratebypass%2Cdur%2Clmt&lsparams=cps%2Cmet%2Cmh%2Cmm%2Cmn%2Cms%2Cmv%2Cmvi%2Cpl%2Crms%2Cinitcwndbps&lsig=APaTxxMwRQIhAIYfIXsG2Mg0YBAlGuZU0i79pNMCBi3VVzDZjPMEKL3DAiBOmeYzrNlr2Cjz0tHeMMhKqwU1lAZ9bN7-1VJLTP3tzQ%3D%3D&sig=AHEqNM4wRQIgDQSplSvens69P4fdQ0E8vxTeuccsztzf2VbxxO7lxx4CIQDa2CSLr_S-poUNiN9vFI9vhPesBlT3bFjd1LgUSXdWQQ%3D%3D.
+[2026-06-07 18:34:21] [ffmpeg] Error opening input files: Server returned 403 Forbidden (access denied)
+[2026-06-07 18:34:22] ffmpeg gagal start (exit code 3436169992)
+[2026-06-07 18:34:25] Memproses [3/4]: https://www.youtube.com/watch?v=0_CXCd0zssM
+[2026-06-07 18:34:41] ffmpeg gagal start (exit code 4294967291)

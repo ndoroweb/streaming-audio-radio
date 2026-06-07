@@ -5,6 +5,7 @@
 PERSYARATAN:
   - Python 3.8 atau lebih baru
   - ffmpeg
+  - Node.js (untuk yt-dlp JS runtime)
   - Koneksi internet stabil
 
 ============================================================
@@ -44,7 +45,20 @@ Cek ffmpeg (buka CMD/PowerShell baru):
   ffmpeg -version
 
 ============================================================
-LANGKAH 3: INSTALL DEPENDENCIES PYTHON
+LANGKAH 3: INSTALL NODE.JS
+============================================================
+
+yt-dlp butuh Node.js sebagai JavaScript runtime untuk
+solve YouTube signature challenge (anti-bot detection).
+
+Download dari: https://nodejs.org/
+Pilih versi LTS, install dengan default settings.
+
+Cek Node.js (buka CMD/PowerShell baru):
+  node --version
+
+============================================================
+LANGKAH 4: INSTALL DEPENDENCIES PYTHON
 ============================================================
 
 Buka CMD/PowerShell di folder project, lalu jalankan:
@@ -55,7 +69,7 @@ Atau install manual:
   pip install yt-dlp
 
 ============================================================
-LANGKAH 4: ISI PLAYLIST
+LANGKAH 5: ISI PLAYLIST
 ============================================================
 
 Buka file playlist.txt, tambahkan URL YouTube per baris:
@@ -73,13 +87,13 @@ Support URL dari:
 Baris yang diawali # akan diabaikan (komentar).
 
 ============================================================
-LANGKAH 5: JALANKAN STREAMER
+LANGKAH 6: JALANKAN STREAMER
 ============================================================
 
   python streamer.py
 
 Streamer akan:
-  1. Cek dependencies (ffmpeg, yt-dlp)
+  1. Cek dependencies (ffmpeg, yt-dlp, Node.js)
   2. Tes koneksi ke Icecast server
   3. Baca playlist.txt
   4. Mulai streaming lagu satu per satu
@@ -113,10 +127,29 @@ Masalah: "ffmpeg tidak ditemukan"
 Masalah: "yt-dlp belum terinstall"
   -> Jalankan: pip install yt-dlp
 
+Masalah: "Signature solving failed" atau "n challenge failed"
+  -> yt-dlp butuh Node.js untuk solve YouTube JS challenge
+  -> Install Node.js dari https://nodejs.org/
+  -> Restart terminal setelah install
+  -> Cek: node --version
+
+Masalah: "No supported JavaScript runtime"
+  -> Install Node.js (LTS) dari https://nodejs.org/
+  -> Pastikan `node` command tersedia di PATH
+
 Masalah: "Tidak dapat terhubung ke Icecast server"
   -> Pastikan server Icecast aktif
   -> Cek host dan port benar
   -> Cek firewall tidak memblokir koneksi
+
+Masalah: "Sign in to confirm you're not a bot" dari YouTube
+  -> Script sudah otomatis handle dengan player_client fallback
+  -> Jika masih gagal, export cookies manual:
+     a. Install extension "Get cookies.txt LOCALLY" di Chrome
+     b. Buka youtube.com, pastikan sudah login
+     c. Klik extension, export cookies sebagai cookies.txt
+     d. Letakkan cookies.txt di folder yang sama dengan streamer.py
+     e. Jalankan lagi: python streamer.py
 
 Masalah: "Gagal mendapatkan audio"
   -> URL mungkin tidak valid atau video private
@@ -138,6 +171,7 @@ FILE DALAM PROJECT
 
   streamer.py      -> Script utama streaming
   playlist.txt     -> Daftar lagu (edit ini)
+  cookies.txt      -> Cookies YouTube (opsional, untuk anti-bot)
   requirements.txt -> Dependencies Python
   setup.bat        -> Installer otomatis Windows
   INSTALL.txt      -> File ini (panduan installasi)
