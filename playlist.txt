@@ -1,0 +1,5 @@
+# Playlist - Satu URL per baris (YouTube, SoundCloud, dll)
+# Baris yang diawali # akan diabaikan
+# Contoh:
+# https://www.youtube.com/watch?v=dQw4w9WgXcQ
+# https://www.youtube.com/watch?v=9bZkp7q19f0
