@@ -18,7 +18,7 @@ except ImportError:
 
 ICECAST_HOST = "uk24freenew.listen2myradio.com"
 ICECAST_PORT = 15849
-ICECAST_PASSWORD = "Premium"
+ICECAST_PASSWORD = "Premium123"
 ICECAST_MOUNT = "/stream"
 SAMPLE_RATE = 44100
 BITRATE = "128k"
